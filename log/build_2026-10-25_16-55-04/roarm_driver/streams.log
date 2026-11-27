@@ -1,0 +1,21 @@
+[2.711s] Invoking command in '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_driver': PYTHONPATH=/home/nishtha/roarm_ws_em0/build/roarm_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/roarm_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/roarm_driver build --build-base /home/nishtha/roarm_ws_em0/build/roarm_driver/build install --record /home/nishtha/roarm_ws_em0/build/roarm_driver/install.log --install-scripts $base/lib/roarm_driver --single-version-externally-managed install_data
+[4.107s] running egg_info
+[4.107s] writing ../../../build/roarm_driver/roarm_driver.egg-info/PKG-INFO
+[4.108s] writing dependency_links to ../../../build/roarm_driver/roarm_driver.egg-info/dependency_links.txt
+[4.108s] writing entry points to ../../../build/roarm_driver/roarm_driver.egg-info/entry_points.txt
+[4.108s] writing requirements to ../../../build/roarm_driver/roarm_driver.egg-info/requires.txt
+[4.108s] writing top-level names to ../../../build/roarm_driver/roarm_driver.egg-info/top_level.txt
+[4.116s] reading manifest file '../../../build/roarm_driver/roarm_driver.egg-info/SOURCES.txt'
+[4.116s] writing manifest file '../../../build/roarm_driver/roarm_driver.egg-info/SOURCES.txt'
+[4.116s] running build
+[4.116s] running build_py
+[4.125s] running install
+[4.126s] running install_lib
+[4.126s] running install_data
+[4.126s] running install_egg_info
+[4.132s] removing '/home/nishtha/roarm_ws_em0/install/roarm_driver/lib/python3.10/site-packages/roarm_driver-0.0.0-py3.10.egg-info' (and everything under it)
+[4.132s] Copying ../../../build/roarm_driver/roarm_driver.egg-info to /home/nishtha/roarm_ws_em0/install/roarm_driver/lib/python3.10/site-packages/roarm_driver-0.0.0-py3.10.egg-info
+[4.132s] running install_scripts
+[4.194s] Installing roarm_driver script to /home/nishtha/roarm_ws_em0/install/roarm_driver/lib/roarm_driver
+[4.197s] writing list of installed files to '/home/nishtha/roarm_ws_em0/build/roarm_driver/install.log'
+[4.769s] Invoked command in '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_driver' returned '0': PYTHONPATH=/home/nishtha/roarm_ws_em0/build/roarm_driver/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/roarm_driver/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/roarm_driver build --build-base /home/nishtha/roarm_ws_em0/build/roarm_driver/build install --record /home/nishtha/roarm_ws_em0/build/roarm_driver/install.log --install-scripts $base/lib/roarm_driver --single-version-externally-managed install_data

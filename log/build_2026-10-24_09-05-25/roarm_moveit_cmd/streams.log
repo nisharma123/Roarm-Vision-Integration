@@ -1,0 +1,40 @@
+[0.527s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit_cmd': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_description:/home/nishtha/roarm_ws_em0/install/moveit_servo:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_description:/home/nishtha/roarm_ws_em0/install/moveit_servo:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/lib:/home/nishtha/roarm_ws_em0/install/moveit_servo/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_moveit_cmd -- -j4 -l4
+[0.788s] [ 14%] Built target getposecmd_tf2
+[0.798s] [ 28%] Built target getposecmd
+[0.800s] [ 50%] Built target movepointcmd
+[0.805s] [ 57%] Built target keyboardcontrol
+[0.873s] [ 71%] Built target movecirclecmd
+[0.881s] [ 85%] Built target setgrippercmd
+[0.909s] [100%] Built target webappcontrol
+[1.262s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit_cmd' returned '0': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_description:/home/nishtha/roarm_ws_em0/install/moveit_servo:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_description:/home/nishtha/roarm_ws_em0/install/moveit_servo:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/lib:/home/nishtha/roarm_ws_em0/install/moveit_servo/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_moveit_cmd -- -j4 -l4
+[1.264s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit_cmd': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_description:/home/nishtha/roarm_ws_em0/install/moveit_servo:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_description:/home/nishtha/roarm_ws_em0/install/moveit_servo:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/lib:/home/nishtha/roarm_ws_em0/install/moveit_servo/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_moveit_cmd
+[1.278s] -- Install configuration: "Release"
+[1.278s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/lib/roarm_moveit_cmd/getposecmd
+[1.279s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/lib/roarm_moveit_cmd/getposecmd_tf2
+[1.279s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/lib/roarm_moveit_cmd/keyboardcontrol
+[1.280s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/lib/roarm_moveit_cmd/movepointcmd
+[1.281s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/lib/roarm_moveit_cmd/movecirclecmd
+[1.283s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/lib/roarm_moveit_cmd/webappcontrol
+[1.283s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/lib/roarm_moveit_cmd/setgrippercmd
+[1.284s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/launch
+[1.284s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/launch/command_control.launch.py
+[1.284s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/config
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/config/command_control.rviz
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/ament_index/resource_index/package_run_dependencies/roarm_moveit_cmd
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/ament_index/resource_index/parent_prefix_path/roarm_moveit_cmd
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/environment/ament_prefix_path.sh
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/environment/ament_prefix_path.dsv
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/environment/path.sh
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/environment/path.dsv
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/local_setup.bash
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/local_setup.sh
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/local_setup.zsh
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/local_setup.dsv
+[1.285s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/package.dsv
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/ament_index/resource_index/packages/roarm_moveit_cmd
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.285s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/cmake/roarm_moveit_cmdConfig.cmake
+[1.286s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/cmake/roarm_moveit_cmdConfig-version.cmake
+[1.286s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd/share/roarm_moveit_cmd/package.xml
+[1.292s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit_cmd' returned '0': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_description:/home/nishtha/roarm_ws_em0/install/moveit_servo:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_description:/home/nishtha/roarm_ws_em0/install/moveit_servo:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/lib:/home/nishtha/roarm_ws_em0/install/moveit_servo/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_moveit_cmd

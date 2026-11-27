@@ -1,0 +1,13 @@
+/home/nishtha/roarm_ws_em0/build/roarm_alexa/CMakeFiles/uninstall.dir
+/home/nishtha/roarm_ws_em0/build/roarm_alexa/CMakeFiles/roarm_alexa_uninstall.dir
+/home/nishtha/roarm_ws_em0/build/roarm_alexa/CMakeFiles/task_server.dir
+/home/nishtha/roarm_ws_em0/build/roarm_alexa/CMakeFiles/task_server_node.dir
+/home/nishtha/roarm_ws_em0/build/roarm_alexa/CMakeFiles/ament_cmake_python_copy_roarm_alexa.dir
+/home/nishtha/roarm_ws_em0/build/roarm_alexa/CMakeFiles/ament_cmake_python_build_roarm_alexa_egg.dir
+/home/nishtha/roarm_ws_em0/build/roarm_alexa/CMakeFiles/test.dir
+/home/nishtha/roarm_ws_em0/build/roarm_alexa/CMakeFiles/edit_cache.dir
+/home/nishtha/roarm_ws_em0/build/roarm_alexa/CMakeFiles/rebuild_cache.dir
+/home/nishtha/roarm_ws_em0/build/roarm_alexa/CMakeFiles/list_install_components.dir
+/home/nishtha/roarm_ws_em0/build/roarm_alexa/CMakeFiles/install.dir
+/home/nishtha/roarm_ws_em0/build/roarm_alexa/CMakeFiles/install/local.dir
+/home/nishtha/roarm_ws_em0/build/roarm_alexa/CMakeFiles/install/strip.dir

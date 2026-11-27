@@ -1,0 +1,79 @@
+[1.337s] Invoking command in '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/build/ros2web/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages:/home/nishtha/roarm_ws_em0/install/ros2web_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/ros2web build --build-base /home/nishtha/roarm_ws_em0/build/ros2web/build install --record /home/nishtha/roarm_ws_em0/build/ros2web/install.log --single-version-externally-managed install_data
+[1.788s] running egg_info
+[1.788s] creating ../../../../build/ros2web/ros2web.egg-info
+[1.789s] writing ../../../../build/ros2web/ros2web.egg-info/PKG-INFO
+[1.789s] writing dependency_links to ../../../../build/ros2web/ros2web.egg-info/dependency_links.txt
+[1.789s] writing entry points to ../../../../build/ros2web/ros2web.egg-info/entry_points.txt
+[1.789s] writing requirements to ../../../../build/ros2web/ros2web.egg-info/requires.txt
+[1.789s] writing top-level names to ../../../../build/ros2web/ros2web.egg-info/top_level.txt
+[1.794s] writing manifest file '../../../../build/ros2web/ros2web.egg-info/SOURCES.txt'
+[1.794s] reading manifest file '../../../../build/ros2web/ros2web.egg-info/SOURCES.txt'
+[1.797s] writing manifest file '../../../../build/ros2web/ros2web.egg-info/SOURCES.txt'
+[1.797s] running build
+[1.797s] running build_py
+[1.797s] creating /home/nishtha/roarm_ws_em0/build/ros2web/build
+[1.797s] creating /home/nishtha/roarm_ws_em0/build/ros2web/build/lib
+[1.797s] creating /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web
+[1.797s] copying ros2web/__init__.py -> /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web
+[1.797s] creating /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/handler
+[1.798s] copying ros2web/handler/__init__.py -> /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/handler
+[1.798s] creating /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/utilities
+[1.798s] copying ros2web/utilities/msg.py -> /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/utilities
+[1.798s] copying ros2web/utilities/__init__.py -> /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/utilities
+[1.798s] copying ros2web/utilities/socket.py -> /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/utilities
+[1.798s] creating /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/api
+[1.798s] copying ros2web/api/ws_client.py -> /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/api
+[1.798s] copying ros2web/api/ros_executor.py -> /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/api
+[1.798s] copying ros2web/api/__init__.py -> /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/api
+[1.798s] copying ros2web/api/handler.py -> /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/api
+[1.798s] creating /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/verb
+[1.798s] copying ros2web/verb/server.py -> /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/verb
+[1.798s] copying ros2web/verb/__init__.py -> /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/verb
+[1.799s] creating /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/command
+[1.799s] copying ros2web/command/web.py -> /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/command
+[1.799s] copying ros2web/command/__init__.py -> /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/command
+[1.799s] running install
+[1.799s] running install_lib
+[1.800s] creating /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web
+[1.800s] creating /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/handler
+[1.800s] copying /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/handler/__init__.py -> /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/handler
+[1.801s] creating /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/utilities
+[1.801s] copying /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/utilities/msg.py -> /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/utilities
+[1.801s] copying /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/utilities/__init__.py -> /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/utilities
+[1.801s] copying /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/utilities/socket.py -> /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/utilities
+[1.801s] copying /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/__init__.py -> /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web
+[1.801s] creating /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/api
+[1.801s] copying /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/api/ws_client.py -> /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/api
+[1.801s] copying /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/api/ros_executor.py -> /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/api
+[1.803s] copying /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/api/__init__.py -> /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/api
+[1.803s] copying /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/api/handler.py -> /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/api
+[1.803s] creating /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/verb
+[1.803s] copying /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/verb/server.py -> /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/verb
+[1.803s] copying /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/verb/__init__.py -> /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/verb
+[1.803s] creating /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/command
+[1.803s] copying /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/command/web.py -> /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/command
+[1.804s] copying /home/nishtha/roarm_ws_em0/build/ros2web/build/lib/ros2web/command/__init__.py -> /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/command
+[1.804s] byte-compiling /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/handler/__init__.py to __init__.cpython-310.pyc
+[1.804s] byte-compiling /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/utilities/msg.py to msg.cpython-310.pyc
+[1.804s] byte-compiling /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/utilities/__init__.py to __init__.cpython-310.pyc
+[1.805s] byte-compiling /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/utilities/socket.py to socket.cpython-310.pyc
+[1.805s] byte-compiling /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/__init__.py to __init__.cpython-310.pyc
+[1.805s] byte-compiling /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/api/ws_client.py to ws_client.cpython-310.pyc
+[1.807s] byte-compiling /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/api/ros_executor.py to ros_executor.cpython-310.pyc
+[1.807s] byte-compiling /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/api/__init__.py to __init__.cpython-310.pyc
+[1.808s] byte-compiling /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/api/handler.py to handler.cpython-310.pyc
+[1.814s] byte-compiling /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/verb/server.py to server.cpython-310.pyc
+[1.814s] byte-compiling /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/verb/__init__.py to __init__.cpython-310.pyc
+[1.814s] byte-compiling /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/command/web.py to web.cpython-310.pyc
+[1.814s] byte-compiling /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web/command/__init__.py to __init__.cpython-310.pyc
+[1.814s] running install_data
+[1.814s] creating /home/nishtha/roarm_ws_em0/install/ros2web/share/ament_index
+[1.815s] creating /home/nishtha/roarm_ws_em0/install/ros2web/share/ament_index/resource_index
+[1.815s] creating /home/nishtha/roarm_ws_em0/install/ros2web/share/ament_index/resource_index/packages
+[1.815s] copying resource/ros2web -> /home/nishtha/roarm_ws_em0/install/ros2web/share/ament_index/resource_index/packages
+[1.815s] copying package.xml -> /home/nishtha/roarm_ws_em0/install/ros2web/share/ros2web
+[1.815s] running install_egg_info
+[1.817s] Copying ../../../../build/ros2web/ros2web.egg-info to /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web-0.0.1-py3.10.egg-info
+[1.818s] running install_scripts
+[1.846s] writing list of installed files to '/home/nishtha/roarm_ws_em0/build/ros2web/install.log'
+[1.885s] Invoked command in '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web' returned '0': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/build/ros2web/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages:/home/nishtha/roarm_ws_em0/install/ros2web_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/ros2web build --build-base /home/nishtha/roarm_ws_em0/build/ros2web/build install --record /home/nishtha/roarm_ws_em0/build/ros2web/install.log --single-version-externally-managed install_data

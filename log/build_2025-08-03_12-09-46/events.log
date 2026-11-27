@@ -1,0 +1,142 @@
+[0.000000] (-) TimerEvent: {}
+[0.000140] (launch_api) JobQueued: {'identifier': 'launch_api', 'dependencies': OrderedDict()}
+[0.000177] (moveit_servo) JobQueued: {'identifier': 'moveit_servo', 'dependencies': OrderedDict()}
+[0.000203] (roarm_description) JobQueued: {'identifier': 'roarm_description', 'dependencies': OrderedDict()}
+[0.000225] (roarm_driver) JobQueued: {'identifier': 'roarm_driver', 'dependencies': OrderedDict()}
+[0.000246] (roarm_moveit_ikfast_plugins) JobQueued: {'identifier': 'roarm_moveit_ikfast_plugins', 'dependencies': OrderedDict()}
+[0.000267] (ros2web_interfaces) JobQueued: {'identifier': 'ros2web_interfaces', 'dependencies': OrderedDict()}
+[0.000287] (roarm_moveit) JobQueued: {'identifier': 'roarm_moveit', 'dependencies': OrderedDict([('roarm_description', '/home/nishtha/roarm_ws_em0/install/roarm_description')])}
+[0.000310] (ros2web) JobQueued: {'identifier': 'ros2web', 'dependencies': OrderedDict([('ros2web_interfaces', '/home/nishtha/roarm_ws_em0/install/ros2web_interfaces')])}
+[0.000332] (roarm_moveit_cmd) JobQueued: {'identifier': 'roarm_moveit_cmd', 'dependencies': OrderedDict([('moveit_servo', '/home/nishtha/roarm_ws_em0/install/moveit_servo'), ('roarm_description', '/home/nishtha/roarm_ws_em0/install/roarm_description'), ('roarm_moveit', '/home/nishtha/roarm_ws_em0/install/roarm_moveit')])}
+[0.000361] (ros2web_app) JobQueued: {'identifier': 'ros2web_app', 'dependencies': OrderedDict([('ros2web_interfaces', '/home/nishtha/roarm_ws_em0/install/ros2web_interfaces'), ('ros2web', '/home/nishtha/roarm_ws_em0/install/ros2web')])}
+[0.000384] (ros2web_example_py) JobQueued: {'identifier': 'ros2web_example_py', 'dependencies': OrderedDict([('ros2web_interfaces', '/home/nishtha/roarm_ws_em0/install/ros2web_interfaces'), ('ros2web', '/home/nishtha/roarm_ws_em0/install/ros2web')])}
+[0.000406] (roarm_web_app) JobQueued: {'identifier': 'roarm_web_app', 'dependencies': OrderedDict([('ros2web_interfaces', '/home/nishtha/roarm_ws_em0/install/ros2web_interfaces'), ('ros2web', '/home/nishtha/roarm_ws_em0/install/ros2web'), ('ros2web_app', '/home/nishtha/roarm_ws_em0/install/ros2web_app')])}
+[0.000429] (ros2web_widgets) JobQueued: {'identifier': 'ros2web_widgets', 'dependencies': OrderedDict([('ros2web_interfaces', '/home/nishtha/roarm_ws_em0/install/ros2web_interfaces'), ('ros2web', '/home/nishtha/roarm_ws_em0/install/ros2web'), ('ros2web_app', '/home/nishtha/roarm_ws_em0/install/ros2web_app')])}
+[0.000804] (ros2web_interfaces) JobStarted: {'identifier': 'ros2web_interfaces'}
+[0.009866] (roarm_description) JobStarted: {'identifier': 'roarm_description'}
+[0.013596] (moveit_servo) JobStarted: {'identifier': 'moveit_servo'}
+[0.018419] (launch_api) JobStarted: {'identifier': 'launch_api'}
+[0.026915] (ros2web_interfaces) JobProgress: {'identifier': 'ros2web_interfaces', 'progress': 'cmake'}
+[0.027581] (ros2web_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces'], 'cwd': '/home/nishtha/roarm_ws_em0/build/ros2web_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'nishtha'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nishtha'), ('OLDPWD', '/home/nishtha'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1369'), ('SYSTEMD_EXEC_PID', '1708'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6062'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nishtha'), ('JOURNAL_STREAM', '8:14164'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nishtha'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/nishtha-ThinkCentre-M900x:@/tmp/.ICE-unix/1516,unix/nishtha-ThinkCentre-M900x:/tmp/.ICE-unix/1516'), ('INVOCATION_ID', '014ee59f9fcc4c7e88b1e6ea75d3e55e'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.RMXPA3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:64718c00-879e-4bc8-aa33-71da05c946d9'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nishtha/roarm_ws_em0/build/ros2web_interfaces'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.031463] (roarm_description) JobProgress: {'identifier': 'roarm_description', 'progress': 'cmake'}
+[0.032636] (roarm_description) Command: {'cmd': ['/usr/bin/cmake', '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_description', '-DCMAKE_INSTALL_PREFIX=/home/nishtha/roarm_ws_em0/install/roarm_description'], 'cwd': '/home/nishtha/roarm_ws_em0/build/roarm_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'nishtha'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nishtha'), ('OLDPWD', '/home/nishtha'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1369'), ('SYSTEMD_EXEC_PID', '1708'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6062'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nishtha'), ('JOURNAL_STREAM', '8:14164'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nishtha'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/nishtha-ThinkCentre-M900x:@/tmp/.ICE-unix/1516,unix/nishtha-ThinkCentre-M900x:/tmp/.ICE-unix/1516'), ('INVOCATION_ID', '014ee59f9fcc4c7e88b1e6ea75d3e55e'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.RMXPA3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:64718c00-879e-4bc8-aa33-71da05c946d9'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nishtha/roarm_ws_em0/build/roarm_description'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.034223] (moveit_servo) JobProgress: {'identifier': 'moveit_servo', 'progress': 'cmake'}
+[0.034648] (moveit_servo) Command: {'cmd': ['/usr/bin/cmake', '/home/nishtha/roarm_ws_em0/src/roarm_main/moveit_servo', '-DCMAKE_INSTALL_PREFIX=/home/nishtha/roarm_ws_em0/install/moveit_servo'], 'cwd': '/home/nishtha/roarm_ws_em0/build/moveit_servo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'en_IN:en'), ('USER', 'nishtha'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/nishtha'), ('OLDPWD', '/home/nishtha'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1369'), ('SYSTEMD_EXEC_PID', '1708'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6062'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'nishtha'), ('JOURNAL_STREAM', '8:14164'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'nishtha'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/nishtha-ThinkCentre-M900x:@/tmp/.ICE-unix/1516,unix/nishtha-ThinkCentre-M900x:/tmp/.ICE-unix/1516'), ('INVOCATION_ID', '014ee59f9fcc4c7e88b1e6ea75d3e55e'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.RMXPA3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:64718c00-879e-4bc8-aa33-71da05c946d9'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/nishtha/roarm_ws_em0/build/moveit_servo'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099546] (-) TimerEvent: {}
+[0.159678] (roarm_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.159897] (ros2web_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.160828] (moveit_servo) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199756] (-) TimerEvent: {}
+[0.263913] (roarm_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.268469] (ros2web_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.270604] (moveit_servo) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.277290] (roarm_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.282279] (moveit_servo) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.282782] (ros2web_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.300856] (-) TimerEvent: {}
+[0.372831] (roarm_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.379651] (ros2web_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.382839] (moveit_servo) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.385493] (roarm_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.386079] (roarm_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.386749] (roarm_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.389936] (ros2web_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.390125] (ros2web_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.390209] (ros2web_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.392465] (moveit_servo) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.392617] (roarm_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.392753] (moveit_servo) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.394125] (moveit_servo) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.394252] (ros2web_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.397057] (moveit_servo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.400941] (-) TimerEvent: {}
+[0.499809] (ros2web_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.501031] (-) TimerEvent: {}
+[0.505823] (roarm_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.509974] (ros2web_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.510293] (ros2web_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.510612] (moveit_servo) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.510902] (ros2web_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.516275] (roarm_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.516691] (roarm_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.518726] (ros2web_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.518858] (roarm_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.520519] (roarm_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.521924] (moveit_servo) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.522525] (moveit_servo) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.523308] (moveit_servo) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.540877] (moveit_servo) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:30 (find_package):\n'}
+[0.541047] (moveit_servo) StderrLine: {'line': b'  By not providing "Findmoveit_common.cmake" in CMAKE_MODULE_PATH this\n'}
+[0.541127] (moveit_servo) StderrLine: {'line': b'  project has asked CMake to find a package configuration file provided by\n'}
+[0.541203] (moveit_servo) StderrLine: {'line': b'  "moveit_common", but CMake did not find one.\n'}
+[0.541271] (moveit_servo) StderrLine: {'line': b'\n'}
+[0.541336] (moveit_servo) StderrLine: {'line': b'  Could not find a package configuration file provided by "moveit_common"\n'}
+[0.541404] (moveit_servo) StderrLine: {'line': b'  with any of the following names:\n'}
+[0.541469] (moveit_servo) StderrLine: {'line': b'\n'}
+[0.541533] (moveit_servo) StderrLine: {'line': b'    moveit_commonConfig.cmake\n'}
+[0.541596] (moveit_servo) StderrLine: {'line': b'    moveit_common-config.cmake\n'}
+[0.541661] (moveit_servo) StderrLine: {'line': b'\n'}
+[0.541735] (moveit_servo) StderrLine: {'line': b'  Add the installation prefix of "moveit_common" to CMAKE_PREFIX_PATH or set\n'}
+[0.541805] (moveit_servo) StderrLine: {'line': b'  "moveit_common_DIR" to a directory containing one of the above files.  If\n'}
+[0.542767] (moveit_servo) StderrLine: {'line': b'  "moveit_common" provides a separate development package or SDK, be sure it\n'}
+[0.542876] (moveit_servo) StderrLine: {'line': b'  has been installed.\n'}
+[0.542948] (moveit_servo) StderrLine: {'line': b'\n'}
+[0.543015] (moveit_servo) StderrLine: {'line': b'\x1b[0m\n'}
+[0.543081] (moveit_servo) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.543157] (moveit_servo) StdoutLine: {'line': b'See also "/home/nishtha/roarm_ws_em0/build/moveit_servo/CMakeFiles/CMakeOutput.log".\n'}
+[0.549926] (moveit_servo) CommandEnded: {'returncode': 1}
+[0.575081] (moveit_servo) JobEnded: {'identifier': 'moveit_servo', 'rc': 1}
+[0.601167] (-) TimerEvent: {}
+[0.701481] (-) TimerEvent: {}
+[0.713685] (roarm_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.717259] (ros2web_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.801610] (-) TimerEvent: {}
+[0.841299] (roarm_description) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.841560] (ros2web_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.846236] (ros2web_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.856429] (ros2web_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.901741] (-) TimerEvent: {}
+[0.920276] (ros2web_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.947267] (roarm_description) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[0.948293] (roarm_description) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[0.949120] (roarm_description) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[0.951503] (roarm_description) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[0.953181] (launch_api) JobEnded: {'identifier': 'launch_api', 'rc': 'SIGINT'}
+[0.953594] (roarm_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[0.957250] (roarm_description) StdoutLine: {'line': b'-- Generating done\n'}
+[0.959398] (roarm_description) StdoutLine: {'line': b'-- Build files have been written to: /home/nishtha/roarm_ws_em0/build/roarm_description\n'}
+[0.964795] (roarm_description) JobEnded: {'identifier': 'roarm_description', 'rc': 'SIGINT'}
+[1.001866] (-) TimerEvent: {}
+[1.102126] (-) TimerEvent: {}
+[1.202376] (-) TimerEvent: {}
+[1.302641] (-) TimerEvent: {}
+[1.310292] (ros2web_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.402757] (-) TimerEvent: {}
+[1.503017] (-) TimerEvent: {}
+[1.507012] (ros2web_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.603133] (-) TimerEvent: {}
+[1.703406] (-) TimerEvent: {}
+[1.776519] (ros2web_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.801005] (ros2web_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.802985] (ros2web_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.803503] (-) TimerEvent: {}
+[1.831417] (ros2web_interfaces) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.831648] (ros2web_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.831725] (ros2web_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.831794] (ros2web_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.856198] (ros2web_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[1.899028] (ros2web_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.903607] (-) TimerEvent: {}
+[1.946139] (ros2web_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[1.957650] (ros2web_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/nishtha/roarm_ws_em0/build/ros2web_interfaces\n'}
+[1.966225] (ros2web_interfaces) JobEnded: {'identifier': 'ros2web_interfaces', 'rc': 'SIGINT'}
+[1.976680] (roarm_driver) JobSkipped: {'identifier': 'roarm_driver'}
+[1.976780] (roarm_moveit_ikfast_plugins) JobSkipped: {'identifier': 'roarm_moveit_ikfast_plugins'}
+[1.976812] (roarm_moveit) JobSkipped: {'identifier': 'roarm_moveit'}
+[1.976838] (ros2web) JobSkipped: {'identifier': 'ros2web'}
+[1.976859] (roarm_moveit_cmd) JobSkipped: {'identifier': 'roarm_moveit_cmd'}
+[1.976877] (ros2web_app) JobSkipped: {'identifier': 'ros2web_app'}
+[1.976992] (ros2web_example_py) JobSkipped: {'identifier': 'ros2web_example_py'}
+[1.977028] (roarm_web_app) JobSkipped: {'identifier': 'roarm_web_app'}
+[1.977050] (ros2web_widgets) JobSkipped: {'identifier': 'ros2web_widgets'}
+[1.977072] (-) EventReactorShutdown: {}

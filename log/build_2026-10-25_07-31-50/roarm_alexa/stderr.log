@@ -1,0 +1,39 @@
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:194:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+  194 |     [01;31m[Kif[m[K(arm_plan_success && gripper_plan_success)
+      |     [01;31m[K^~[m[K
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:200:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kelse[m[K’
+  200 |     [01;31m[Kelse[m[K
+      |     [01;31m[K^~~~[m[K
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:206:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kresult[m[K’ does not name a type
+  206 |     [01;31m[Kresult[m[K->success = true;
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:207:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kgoal_handle[m[K’ does not name a type
+  207 |     [01;31m[Kgoal_handle[m[K->succeed(result);
+      |     [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:1[m[K:
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:208:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kdo[m[K’
+  208 |     [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Goal succeeded");
+      |     [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:208:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kwhile[m[K’
+  208 |     [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Goal succeeded");
+      |     [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:209:4:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ after class definition
+  209 |   }
+      |    [01;31m[K^[m[K
+      |    [32m[K;[m[K
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:211:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+  211 | [01;31m[K}[m[K  // namespace roarm_alexa
+      | [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/task_server.dir/build.make:76: CMakeFiles/task_server.dir/src/task_server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:142: CMakeFiles/task_server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,133 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Release-c6084a36af52f0df6b3c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "roarm_moveit_cmd",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "getposecmd::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-getposecmd-Release-6bd2a3caee14e9db8212.json",
+					"name" : "getposecmd",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "getposecmd_tf2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-getposecmd_tf2-Release-f7aac0c6b6e765015046.json",
+					"name" : "getposecmd_tf2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "keyboardcontrol::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-keyboardcontrol-Release-1ee7168f5ff7a30b69b8.json",
+					"name" : "keyboardcontrol",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "movecirclecmd::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-movecirclecmd-Release-8fda7e52da1cfba05e10.json",
+					"name" : "movecirclecmd",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "movepointcmd::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-movepointcmd-Release-849f129f9b3edfb9243e.json",
+					"name" : "movepointcmd",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit_cmd_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit_cmd_uninstall-Release-1ec84c1c62a0ab60c90e.json",
+					"name" : "roarm_moveit_cmd_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "setgrippercmd::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-setgrippercmd-Release-5acf19bf9712d4b6e795.json",
+					"name" : "setgrippercmd",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-Release-c0e89ab2aaaa2cefedce.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "webappcontrol::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-webappcontrol-Release-1d91250451d3b5bd83a6.json",
+					"name" : "webappcontrol",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/nishtha/roarm_ws_em0/build/roarm_moveit_cmd",
+		"source" : "/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_moveit_cmd"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

@@ -1,0 +1,1 @@
+Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/nishtha/roarm_ws_em0/src/roarm_main/roarm_description -DCMAKE_INSTALL_PREFIX=/home/nishtha/roarm_ws_em0/install/roarm_description

@@ -1,0 +1,160 @@
+[0.061s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_msgs -- -j4 -l4
+[0.332s] [  3%] Built target roarm_msgs__rs
+[0.374s] [  6%] Built target roarm_msgs__cpp
+[0.428s] [ 15%] Built target roarm_msgs__rosidl_generator_c
+[0.453s] [ 25%] Built target roarm_msgs__rosidl_typesupport_fastrtps_cpp
+[0.501s] [ 25%] Built target ament_cmake_python_copy_roarm_msgs
+[0.542s] [ 34%] Built target roarm_msgs__rosidl_typesupport_cpp
+[0.545s] [ 43%] Built target roarm_msgs__rosidl_typesupport_introspection_cpp
+[0.598s] [ 53%] Built target roarm_msgs__rosidl_typesupport_fastrtps_c
+[0.601s] [ 62%] Built target roarm_msgs__rosidl_typesupport_introspection_c
+[0.666s] [ 71%] Built target roarm_msgs__rosidl_typesupport_c
+[0.792s] [ 71%] Built target roarm_msgs
+[0.953s] [ 75%] Built target roarm_msgs__py
+[1.216s] [ 81%] Built target roarm_msgs__rosidl_generator_py
+[1.297s] [ 87%] Built target roarm_msgs__rosidl_typesupport_introspection_c__pyext
+[1.312s] [ 93%] Built target roarm_msgs__rosidl_typesupport_fastrtps_c__pyext
+[1.313s] [100%] Built target roarm_msgs__rosidl_typesupport_c__pyext
+[1.919s] running egg_info
+[1.920s] writing roarm_msgs.egg-info/PKG-INFO
+[1.920s] writing dependency_links to roarm_msgs.egg-info/dependency_links.txt
+[1.921s] writing top-level names to roarm_msgs.egg-info/top_level.txt
+[1.924s] reading manifest file 'roarm_msgs.egg-info/SOURCES.txt'
+[1.926s] writing manifest file 'roarm_msgs.egg-info/SOURCES.txt'
+[1.993s] [100%] Built target ament_cmake_python_build_roarm_msgs_egg
+[2.192s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_msgs -- -j4 -l4
+[2.192s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_msgs
+[2.218s] -- Install configuration: ""
+[2.218s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/ament_index/resource_index/rosidl_interfaces/roarm_msgs
+[2.218s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs
+[2.218s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action
+[2.218s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/roarm_task.h
+[2.218s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail
+[2.218s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__functions.c
+[2.218s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__struct.h
+[2.218s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__type_support.h
+[2.219s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__functions.h
+[2.219s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/msg
+[2.219s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/msg/rosidl_generator_c__visibility_control.h
+[2.219s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/environment/library_path.sh
+[2.219s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/environment/library_path.dsv
+[2.227s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/lib/libroarm_msgs__rosidl_generator_c.so
+[2.230s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs
+[2.233s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action
+[2.233s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail
+[2.233s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__rosidl_typesupport_fastrtps_c.h
+[2.233s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/msg
+[2.233s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.233s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/lib/libroarm_msgs__rosidl_typesupport_fastrtps_c.so
+[2.234s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs
+[2.234s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action
+[2.234s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/roarm_task.hpp
+[2.234s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail
+[2.234s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__builder.hpp
+[2.235s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__traits.hpp
+[2.235s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__struct.hpp
+[2.236s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__type_support.hpp
+[2.236s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/msg
+[2.236s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.236s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs
+[2.236s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action
+[2.236s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail
+[2.238s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__rosidl_typesupport_fastrtps_cpp.hpp
+[2.238s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/dds_fastrtps
+[2.238s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/msg
+[2.239s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.239s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/lib/libroarm_msgs__rosidl_typesupport_fastrtps_cpp.so
+[2.239s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs
+[2.240s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action
+[2.240s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail
+[2.240s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__type_support.c
+[2.240s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__rosidl_typesupport_introspection_c.h
+[2.240s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/msg
+[2.240s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.240s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/lib/libroarm_msgs__rosidl_typesupport_introspection_c.so
+[2.240s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/lib/libroarm_msgs__rosidl_typesupport_c.so
+[2.240s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs
+[2.241s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action
+[2.241s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail
+[2.241s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__type_support.cpp
+[2.241s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/include/roarm_msgs/roarm_msgs/action/detail/roarm_task__rosidl_typesupport_introspection_cpp.hpp
+[2.241s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/lib/libroarm_msgs__rosidl_typesupport_introspection_cpp.so
+[2.253s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/lib/libroarm_msgs__rosidl_typesupport_cpp.so
+[2.255s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/environment/pythonpath.sh
+[2.255s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/environment/pythonpath.dsv
+[2.255s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs-0.0.0-py3.10.egg-info
+[2.255s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[2.255s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[2.255s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[2.255s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[2.256s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs
+[2.256s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/action
+[2.256s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/action/_roarm_task_s.c
+[2.256s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/action/_roarm_task.py
+[2.256s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/action/__init__.py
+[2.256s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/_roarm_msgs_s.ep.rosidl_typesupport_c.c
+[2.256s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/roarm_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.256s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/_roarm_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[2.257s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/_roarm_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.257s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/__init__.py
+[2.257s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/roarm_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.257s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/roarm_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.257s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/libroarm_msgs__rosidl_generator_py.so
+[2.430s] Listing '/home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs'...
+[2.431s] Listing '/home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/action'...
+[2.465s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/roarm_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.482s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/roarm_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.485s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages/roarm_msgs/roarm_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.486s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/lib/libroarm_msgs__rosidl_generator_py.so
+[2.486s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/ament_index/resource_index/rust_packages/roarm_msgs
+[2.486s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/rust
+[2.486s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/rust/src
+[2.486s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/rust/src/action
+[2.486s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/rust/src/action/rmw.rs
+[2.486s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/rust/src/lib.rs
+[2.486s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/rust/src/action.rs
+[2.487s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/rust/Cargo.toml
+[2.487s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/rust/build.rs
+[2.487s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/action/RoarmTask.idl
+[2.487s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/action/RoarmTask.action
+[2.487s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/ament_index/resource_index/package_run_dependencies/roarm_msgs
+[2.487s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/ament_index/resource_index/parent_prefix_path/roarm_msgs
+[2.487s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/environment/ament_prefix_path.sh
+[2.487s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/environment/ament_prefix_path.dsv
+[2.487s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/environment/path.sh
+[2.487s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/environment/path.dsv
+[2.491s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/local_setup.bash
+[2.492s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/local_setup.sh
+[2.498s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/local_setup.zsh
+[2.500s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/local_setup.dsv
+[2.501s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/package.dsv
+[2.501s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/ament_index/resource_index/packages/roarm_msgs
+[2.501s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/export_roarm_msgs__rosidl_generator_cExport.cmake
+[2.501s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/export_roarm_msgs__rosidl_generator_cExport-noconfig.cmake
+[2.501s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/export_roarm_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[2.501s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/export_roarm_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.501s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/export_roarm_msgs__rosidl_generator_cppExport.cmake
+[2.501s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/export_roarm_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.501s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/export_roarm_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.501s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/roarm_msgs__rosidl_typesupport_introspection_cExport.cmake
+[2.501s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/roarm_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.501s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/roarm_msgs__rosidl_typesupport_cExport.cmake
+[2.501s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/roarm_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[2.502s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/roarm_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[2.502s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/roarm_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.502s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/roarm_msgs__rosidl_typesupport_cppExport.cmake
+[2.502s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/roarm_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[2.502s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/export_roarm_msgs__rosidl_generator_pyExport.cmake
+[2.502s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/export_roarm_msgs__rosidl_generator_pyExport-noconfig.cmake
+[2.502s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/rosidl_cmake-extras.cmake
+[2.507s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.507s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.507s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[2.507s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[2.508s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.508s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.508s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[2.508s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/roarm_msgsConfig.cmake
+[2.508s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake/roarm_msgsConfig-version.cmake
+[2.508s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/package.xml
+[2.594s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_msgs

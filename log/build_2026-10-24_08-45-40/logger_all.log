@@ -1,0 +1,890 @@
+[0.209s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/usr/bin/colcon', 'build'][0m
+[0.209s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x77d207f0edd0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x77d2080a86d0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x77d2080a86d0>>, mixin_verb=('build',))[0m
+[0.620s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[0.620s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[0.620s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[0.620s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[0.621s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[0.621s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[0.621s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/home/nishtha/roarm_ws_em0'
+[0.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[0.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[0.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[0.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[0.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[0.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[0.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[0.621s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[0.636s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['cmake', 'python']
+[0.636s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'cmake'
+[0.636s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python'
+[0.637s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['python_setup_py']
+[0.637s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python_setup_py'
+[0.637s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.637s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extension 'ignore'
+[0.637s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) ignored
+[0.637s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extensions ['ignore', 'ignore_ament_install']
+[0.637s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extension 'ignore'
+[0.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extension 'ignore_ament_install'
+[0.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extensions ['colcon_pkg']
+[0.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extension 'colcon_pkg'
+[0.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extensions ['colcon_meta']
+[0.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extension 'colcon_meta'
+[0.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extensions ['ros']
+[0.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extension 'ros'
+[0.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extensions ['cmake', 'python']
+[0.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extension 'cmake'
+[0.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extension 'python'
+[0.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extensions ['python_setup_py']
+[0.638s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(images) by extension 'python_setup_py'
+[0.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extension 'ignore'
+[0.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) ignored
+[0.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extension 'ignore'
+[0.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) ignored
+[0.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.639s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore'
+[0.640s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore_ament_install'
+[0.640s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_pkg']
+[0.640s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_pkg'
+[0.640s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_meta']
+[0.640s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_meta'
+[0.640s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ros']
+[0.640s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ros'
+[0.640s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['cmake', 'python']
+[0.640s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'cmake'
+[0.640s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python'
+[0.640s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['python_setup_py']
+[0.640s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python_setup_py'
+[0.640s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extensions ['ignore', 'ignore_ament_install']
+[0.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extension 'ignore'
+[0.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extension 'ignore_ament_install'
+[0.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extensions ['colcon_pkg']
+[0.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extension 'colcon_pkg'
+[0.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extensions ['colcon_meta']
+[0.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extension 'colcon_meta'
+[0.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extensions ['ros']
+[0.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extension 'ros'
+[0.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extensions ['cmake', 'python']
+[0.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extension 'cmake'
+[0.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extension 'python'
+[0.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extensions ['python_setup_py']
+[0.641s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else) by extension 'python_setup_py'
+[0.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/launch_api) by extensions ['ignore', 'ignore_ament_install']
+[0.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/launch_api) by extension 'ignore'
+[0.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/launch_api) by extension 'ignore_ament_install'
+[0.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/launch_api) by extensions ['colcon_pkg']
+[0.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/launch_api) by extension 'colcon_pkg'
+[0.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/launch_api) by extensions ['colcon_meta']
+[0.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/launch_api) by extension 'colcon_meta'
+[0.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/launch_api) by extensions ['ros']
+[0.642s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/launch_api) by extension 'ros'
+[0.646s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_else/launch_api' with type 'ros.ament_python' and name 'launch_api'[0m
+[0.646s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.646s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extension 'ignore'
+[0.646s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extension 'ignore_ament_install'
+[0.646s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extensions ['colcon_pkg']
+[0.646s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extension 'colcon_pkg'
+[0.646s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extensions ['colcon_meta']
+[0.646s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extension 'colcon_meta'
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extensions ['ros']
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extension 'ros'
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extensions ['cmake', 'python']
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extension 'cmake'
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extension 'python'
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extensions ['python_setup_py']
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2) by extension 'python_setup_py'
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extensions ['ignore', 'ignore_ament_install']
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extension 'ignore'
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extension 'ignore_ament_install'
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extensions ['colcon_pkg']
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extension 'colcon_pkg'
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extensions ['colcon_meta']
+[0.647s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extension 'colcon_meta'
+[0.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extensions ['ros']
+[0.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extension 'ros'
+[0.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extensions ['cmake', 'python']
+[0.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extension 'cmake'
+[0.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extension 'python'
+[0.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extensions ['python_setup_py']
+[0.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples) by extension 'python_setup_py'
+[0.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples/ros2web_example_cpp) by extensions ['ignore', 'ignore_ament_install']
+[0.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples/ros2web_example_cpp) by extension 'ignore'
+[0.648s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples/ros2web_example_cpp) ignored
+[0.649s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples/ros2web_example_py) by extensions ['ignore', 'ignore_ament_install']
+[0.649s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples/ros2web_example_py) by extension 'ignore'
+[0.649s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples/ros2web_example_py) by extension 'ignore_ament_install'
+[0.649s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples/ros2web_example_py) by extensions ['colcon_pkg']
+[0.649s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples/ros2web_example_py) by extension 'colcon_pkg'
+[0.649s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples/ros2web_example_py) by extensions ['colcon_meta']
+[0.649s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples/ros2web_example_py) by extension 'colcon_meta'
+[0.649s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples/ros2web_example_py) by extensions ['ros']
+[0.649s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/examples/ros2web_example_py) by extension 'ros'
+[0.650s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_else/ros2web-ros2/examples/ros2web_example_py' with type 'ros.ament_python' and name 'ros2web_example_py'[0m
+[0.650s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web) by extensions ['ignore', 'ignore_ament_install']
+[0.651s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web) by extension 'ignore'
+[0.651s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web) by extension 'ignore_ament_install'
+[0.651s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web) by extensions ['colcon_pkg']
+[0.651s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web) by extension 'colcon_pkg'
+[0.651s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web) by extensions ['colcon_meta']
+[0.651s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web) by extension 'colcon_meta'
+[0.651s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web) by extensions ['ros']
+[0.651s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web) by extension 'ros'
+[0.652s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_else/ros2web-ros2/ros2web' with type 'ros.ament_python' and name 'ros2web'[0m
+[0.652s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.652s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web_interfaces) by extension 'ignore'
+[0.652s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web_interfaces) by extension 'ignore_ament_install'
+[0.652s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web_interfaces) by extensions ['colcon_pkg']
+[0.652s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web_interfaces) by extension 'colcon_pkg'
+[0.653s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web_interfaces) by extensions ['colcon_meta']
+[0.653s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web_interfaces) by extension 'colcon_meta'
+[0.653s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web_interfaces) by extensions ['ros']
+[0.653s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web-ros2/ros2web_interfaces) by extension 'ros'
+[0.654s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_else/ros2web-ros2/ros2web_interfaces' with type 'ros.ament_cmake' and name 'ros2web_interfaces'[0m
+[0.654s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extensions ['ignore', 'ignore_ament_install']
+[0.654s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extension 'ignore'
+[0.654s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extension 'ignore_ament_install'
+[0.654s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extensions ['colcon_pkg']
+[0.654s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extension 'colcon_pkg'
+[0.654s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extensions ['colcon_meta']
+[0.654s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extension 'colcon_meta'
+[0.654s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extensions ['ros']
+[0.654s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extension 'ros'
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extensions ['cmake', 'python']
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extension 'cmake'
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extension 'python'
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extensions ['python_setup_py']
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app) by extension 'python_setup_py'
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extensions ['ignore', 'ignore_ament_install']
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extension 'ignore'
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extension 'ignore_ament_install'
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extensions ['colcon_pkg']
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extension 'colcon_pkg'
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extensions ['colcon_meta']
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extension 'colcon_meta'
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extensions ['ros']
+[0.655s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extension 'ros'
+[0.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extensions ['cmake', 'python']
+[0.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extension 'cmake'
+[0.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extension 'python'
+[0.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extensions ['python_setup_py']
+[0.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples) by extension 'python_setup_py'
+[0.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples/ros2web_widgets) by extensions ['ignore', 'ignore_ament_install']
+[0.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples/ros2web_widgets) by extension 'ignore'
+[0.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples/ros2web_widgets) by extension 'ignore_ament_install'
+[0.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples/ros2web_widgets) by extensions ['colcon_pkg']
+[0.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples/ros2web_widgets) by extension 'colcon_pkg'
+[0.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples/ros2web_widgets) by extensions ['colcon_meta']
+[0.656s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples/ros2web_widgets) by extension 'colcon_meta'
+[0.657s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples/ros2web_widgets) by extensions ['ros']
+[0.657s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/examples/ros2web_widgets) by extension 'ros'
+[0.657s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_else/ros2web_app/examples/ros2web_widgets' with type 'ros.ament_python' and name 'ros2web_widgets'[0m
+[0.658s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/ros2web_app) by extensions ['ignore', 'ignore_ament_install']
+[0.658s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/ros2web_app) by extension 'ignore'
+[0.658s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/ros2web_app) by extension 'ignore_ament_install'
+[0.658s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/ros2web_app) by extensions ['colcon_pkg']
+[0.658s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/ros2web_app) by extension 'colcon_pkg'
+[0.658s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/ros2web_app) by extensions ['colcon_meta']
+[0.658s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/ros2web_app) by extension 'colcon_meta'
+[0.658s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/ros2web_app) by extensions ['ros']
+[0.658s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/ros2web_app) by extension 'ros'
+[0.659s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_else/ros2web_app/ros2web_app' with type 'ros.ament_python' and name 'ros2web_app'[0m
+[0.659s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extensions ['ignore', 'ignore_ament_install']
+[0.659s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extension 'ignore'
+[0.659s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extension 'ignore_ament_install'
+[0.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extensions ['colcon_pkg']
+[0.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extension 'colcon_pkg'
+[0.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extensions ['colcon_meta']
+[0.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extension 'colcon_meta'
+[0.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extensions ['ros']
+[0.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extension 'ros'
+[0.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extensions ['cmake', 'python']
+[0.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extension 'cmake'
+[0.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extension 'python'
+[0.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extensions ['python_setup_py']
+[0.660s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app) by extension 'python_setup_py'
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extensions ['ignore', 'ignore_ament_install']
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extension 'ignore'
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extension 'ignore_ament_install'
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extensions ['colcon_pkg']
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extension 'colcon_pkg'
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extensions ['colcon_meta']
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extension 'colcon_meta'
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extensions ['ros']
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extension 'ros'
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extensions ['cmake', 'python']
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extension 'cmake'
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extension 'python'
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extensions ['python_setup_py']
+[0.661s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src) by extension 'python_setup_py'
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extensions ['ignore', 'ignore_ament_install']
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extension 'ignore'
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extension 'ignore_ament_install'
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extensions ['colcon_pkg']
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extension 'colcon_pkg'
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extensions ['colcon_meta']
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extension 'colcon_meta'
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extensions ['ros']
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extension 'ros'
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extensions ['cmake', 'python']
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extension 'cmake'
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extension 'python'
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extensions ['python_setup_py']
+[0.662s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/assets) by extension 'python_setup_py'
+[0.663s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extensions ['ignore', 'ignore_ament_install']
+[0.663s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extension 'ignore'
+[0.663s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extension 'ignore_ament_install'
+[0.663s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extensions ['colcon_pkg']
+[0.663s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extension 'colcon_pkg'
+[0.663s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extensions ['colcon_meta']
+[0.663s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extension 'colcon_meta'
+[0.663s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extensions ['ros']
+[0.663s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extension 'ros'
+[0.663s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extensions ['cmake', 'python']
+[0.663s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extension 'cmake'
+[0.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extension 'python'
+[0.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extensions ['python_setup_py']
+[0.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components) by extension 'python_setup_py'
+[0.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extensions ['ignore', 'ignore_ament_install']
+[0.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extension 'ignore'
+[0.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extension 'ignore_ament_install'
+[0.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extensions ['colcon_pkg']
+[0.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extension 'colcon_pkg'
+[0.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extensions ['colcon_meta']
+[0.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extension 'colcon_meta'
+[0.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extensions ['ros']
+[0.664s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extension 'ros'
+[0.665s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extensions ['cmake', 'python']
+[0.665s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extension 'cmake'
+[0.665s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extension 'python'
+[0.665s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extensions ['python_setup_py']
+[0.665s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Grid) by extension 'python_setup_py'
+[0.665s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extensions ['ignore', 'ignore_ament_install']
+[0.665s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extension 'ignore'
+[0.665s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extension 'ignore_ament_install'
+[0.665s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extensions ['colcon_pkg']
+[0.665s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extension 'colcon_pkg'
+[0.666s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extensions ['colcon_meta']
+[0.666s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extension 'colcon_meta'
+[0.666s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extensions ['ros']
+[0.666s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extension 'ros'
+[0.666s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extensions ['cmake', 'python']
+[0.666s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extension 'cmake'
+[0.666s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extension 'python'
+[0.666s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extensions ['python_setup_py']
+[0.666s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Image) by extension 'python_setup_py'
+[0.666s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extensions ['ignore', 'ignore_ament_install']
+[0.666s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extension 'ignore'
+[0.666s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extension 'ignore_ament_install'
+[0.667s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extensions ['colcon_pkg']
+[0.667s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extension 'colcon_pkg'
+[0.667s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extensions ['colcon_meta']
+[0.667s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extension 'colcon_meta'
+[0.667s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extensions ['ros']
+[0.667s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extension 'ros'
+[0.667s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extensions ['cmake', 'python']
+[0.667s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extension 'cmake'
+[0.667s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extension 'python'
+[0.667s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extensions ['python_setup_py']
+[0.667s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/InputGroup) by extension 'python_setup_py'
+[0.668s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extensions ['ignore', 'ignore_ament_install']
+[0.668s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extension 'ignore'
+[0.668s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extension 'ignore_ament_install'
+[0.668s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extensions ['colcon_pkg']
+[0.668s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extension 'colcon_pkg'
+[0.668s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extensions ['colcon_meta']
+[0.668s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extension 'colcon_meta'
+[0.668s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extensions ['ros']
+[0.668s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extension 'ros'
+[0.668s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extensions ['cmake', 'python']
+[0.668s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extension 'cmake'
+[0.668s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extension 'python'
+[0.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extensions ['python_setup_py']
+[0.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Joystick) by extension 'python_setup_py'
+[0.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extensions ['ignore', 'ignore_ament_install']
+[0.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extension 'ignore'
+[0.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extension 'ignore_ament_install'
+[0.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extensions ['colcon_pkg']
+[0.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extension 'colcon_pkg'
+[0.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extensions ['colcon_meta']
+[0.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extension 'colcon_meta'
+[0.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extensions ['ros']
+[0.669s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extension 'ros'
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extensions ['cmake', 'python']
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extension 'cmake'
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extension 'python'
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extensions ['python_setup_py']
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleInput) by extension 'python_setup_py'
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extensions ['ignore', 'ignore_ament_install']
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extension 'ignore'
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extension 'ignore_ament_install'
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extensions ['colcon_pkg']
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extension 'colcon_pkg'
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extensions ['colcon_meta']
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extension 'colcon_meta'
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extensions ['ros']
+[0.670s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extension 'ros'
+[0.671s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extensions ['cmake', 'python']
+[0.671s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extension 'cmake'
+[0.671s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extension 'python'
+[0.671s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extensions ['python_setup_py']
+[0.671s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/SimpleList) by extension 'python_setup_py'
+[0.671s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extensions ['ignore', 'ignore_ament_install']
+[0.671s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extension 'ignore'
+[0.671s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extension 'ignore_ament_install'
+[0.671s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extensions ['colcon_pkg']
+[0.671s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extension 'colcon_pkg'
+[0.671s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extensions ['colcon_meta']
+[0.672s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extension 'colcon_meta'
+[0.672s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extensions ['ros']
+[0.672s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extension 'ros'
+[0.672s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extensions ['cmake', 'python']
+[0.672s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extension 'cmake'
+[0.672s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extension 'python'
+[0.672s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extensions ['python_setup_py']
+[0.672s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Slider) by extension 'python_setup_py'
+[0.672s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extensions ['ignore', 'ignore_ament_install']
+[0.672s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extension 'ignore'
+[0.672s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extension 'ignore_ament_install'
+[0.673s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extensions ['colcon_pkg']
+[0.673s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extension 'colcon_pkg'
+[0.673s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extensions ['colcon_meta']
+[0.673s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extension 'colcon_meta'
+[0.673s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extensions ['ros']
+[0.673s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extension 'ros'
+[0.673s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extensions ['cmake', 'python']
+[0.673s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extension 'cmake'
+[0.673s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extension 'python'
+[0.673s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extensions ['python_setup_py']
+[0.673s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/components/Switch) by extension 'python_setup_py'
+[0.673s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extensions ['ignore', 'ignore_ament_install']
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extension 'ignore'
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extension 'ignore_ament_install'
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extensions ['colcon_pkg']
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extension 'colcon_pkg'
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extensions ['colcon_meta']
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extension 'colcon_meta'
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extensions ['ros']
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extension 'ros'
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extensions ['cmake', 'python']
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extension 'cmake'
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extension 'python'
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extensions ['python_setup_py']
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers) by extension 'python_setup_py'
+[0.674s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extensions ['ignore', 'ignore_ament_install']
+[0.675s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extension 'ignore'
+[0.675s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extension 'ignore_ament_install'
+[0.675s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extensions ['colcon_pkg']
+[0.675s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extension 'colcon_pkg'
+[0.675s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extensions ['colcon_meta']
+[0.675s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extension 'colcon_meta'
+[0.675s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extensions ['ros']
+[0.675s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extension 'ros'
+[0.675s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extensions ['cmake', 'python']
+[0.675s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extension 'cmake'
+[0.675s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extension 'python'
+[0.675s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extensions ['python_setup_py']
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/containers/App) by extension 'python_setup_py'
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extensions ['ignore', 'ignore_ament_install']
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extension 'ignore'
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extension 'ignore_ament_install'
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extensions ['colcon_pkg']
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extension 'colcon_pkg'
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extensions ['colcon_meta']
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extension 'colcon_meta'
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extensions ['ros']
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extension 'ros'
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extensions ['cmake', 'python']
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extension 'cmake'
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extension 'python'
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extensions ['python_setup_py']
+[0.676s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/hooks) by extension 'python_setup_py'
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extensions ['ignore', 'ignore_ament_install']
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extension 'ignore'
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extension 'ignore_ament_install'
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extensions ['colcon_pkg']
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extension 'colcon_pkg'
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extensions ['colcon_meta']
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extension 'colcon_meta'
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extensions ['ros']
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extension 'ros'
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extensions ['cmake', 'python']
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extension 'cmake'
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extension 'python'
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extensions ['python_setup_py']
+[0.677s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/routes) by extension 'python_setup_py'
+[0.678s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extensions ['ignore', 'ignore_ament_install']
+[0.678s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extension 'ignore'
+[0.678s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extension 'ignore_ament_install'
+[0.678s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extensions ['colcon_pkg']
+[0.678s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extension 'colcon_pkg'
+[0.678s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extensions ['colcon_meta']
+[0.678s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extension 'colcon_meta'
+[0.678s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extensions ['ros']
+[0.678s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extension 'ros'
+[0.678s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extensions ['cmake', 'python']
+[0.678s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extension 'cmake'
+[0.678s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extension 'python'
+[0.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extensions ['python_setup_py']
+[0.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/styles) by extension 'python_setup_py'
+[0.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extensions ['ignore', 'ignore_ament_install']
+[0.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extension 'ignore'
+[0.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extension 'ignore_ament_install'
+[0.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extensions ['colcon_pkg']
+[0.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extension 'colcon_pkg'
+[0.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extensions ['colcon_meta']
+[0.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extension 'colcon_meta'
+[0.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extensions ['ros']
+[0.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extension 'ros'
+[0.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extensions ['cmake', 'python']
+[0.679s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extension 'cmake'
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extension 'python'
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extensions ['python_setup_py']
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_else/ros2web_app/web_app/src/utils) by extension 'python_setup_py'
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extensions ['ignore', 'ignore_ament_install']
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extension 'ignore'
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extension 'ignore_ament_install'
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extensions ['colcon_pkg']
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extension 'colcon_pkg'
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extensions ['colcon_meta']
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extension 'colcon_meta'
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extensions ['ros']
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extension 'ros'
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extensions ['cmake', 'python']
+[0.680s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extension 'cmake'
+[0.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extension 'python'
+[0.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extensions ['python_setup_py']
+[0.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main) by extension 'python_setup_py'
+[0.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/moveit_servo) by extensions ['ignore', 'ignore_ament_install']
+[0.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/moveit_servo) by extension 'ignore'
+[0.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/moveit_servo) by extension 'ignore_ament_install'
+[0.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/moveit_servo) by extensions ['colcon_pkg']
+[0.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/moveit_servo) by extension 'colcon_pkg'
+[0.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/moveit_servo) by extensions ['colcon_meta']
+[0.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/moveit_servo) by extension 'colcon_meta'
+[0.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/moveit_servo) by extensions ['ros']
+[0.681s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/moveit_servo) by extension 'ros'
+[0.683s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_main/moveit_servo' with type 'ros.ament_cmake' and name 'moveit_servo'[0m
+[0.684s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_alexa) by extensions ['ignore', 'ignore_ament_install']
+[0.684s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_alexa) by extension 'ignore'
+[0.684s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_alexa) by extension 'ignore_ament_install'
+[0.684s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_alexa) by extensions ['colcon_pkg']
+[0.684s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_alexa) by extension 'colcon_pkg'
+[0.684s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_alexa) by extensions ['colcon_meta']
+[0.684s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_alexa) by extension 'colcon_meta'
+[0.684s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_alexa) by extensions ['ros']
+[0.684s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_alexa) by extension 'ros'
+[0.685s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_main/roarm_alexa' with type 'ros.ament_cmake' and name 'roarm_alexa'[0m
+[0.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_description) by extensions ['ignore', 'ignore_ament_install']
+[0.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_description) by extension 'ignore'
+[0.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_description) by extension 'ignore_ament_install'
+[0.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_description) by extensions ['colcon_pkg']
+[0.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_description) by extension 'colcon_pkg'
+[0.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_description) by extensions ['colcon_meta']
+[0.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_description) by extension 'colcon_meta'
+[0.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_description) by extensions ['ros']
+[0.686s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_description) by extension 'ros'
+[0.687s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_main/roarm_description' with type 'ros.ament_cmake' and name 'roarm_description'[0m
+[0.687s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.687s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_driver) by extension 'ignore'
+[0.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_driver) by extension 'ignore_ament_install'
+[0.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_driver) by extensions ['colcon_pkg']
+[0.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_driver) by extension 'colcon_pkg'
+[0.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_driver) by extensions ['colcon_meta']
+[0.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_driver) by extension 'colcon_meta'
+[0.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_driver) by extensions ['ros']
+[0.688s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_driver) by extension 'ros'
+[0.689s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_main/roarm_driver' with type 'ros.ament_python' and name 'roarm_driver'[0m
+[0.689s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.689s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit) by extension 'ignore'
+[0.689s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit) by extension 'ignore_ament_install'
+[0.689s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit) by extensions ['colcon_pkg']
+[0.689s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit) by extension 'colcon_pkg'
+[0.689s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit) by extensions ['colcon_meta']
+[0.689s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit) by extension 'colcon_meta'
+[0.689s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit) by extensions ['ros']
+[0.689s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit) by extension 'ros'
+[0.690s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_main/roarm_moveit' with type 'ros.ament_cmake' and name 'roarm_moveit'[0m
+[0.691s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_cmd) by extensions ['ignore', 'ignore_ament_install']
+[0.691s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_cmd) by extension 'ignore'
+[0.691s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_cmd) by extension 'ignore_ament_install'
+[0.691s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_cmd) by extensions ['colcon_pkg']
+[0.691s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_cmd) by extension 'colcon_pkg'
+[0.691s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_cmd) by extensions ['colcon_meta']
+[0.691s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_cmd) by extension 'colcon_meta'
+[0.691s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_cmd) by extensions ['ros']
+[0.691s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_cmd) by extension 'ros'
+[0.694s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_main/roarm_moveit_cmd' with type 'ros.ament_cmake' and name 'roarm_moveit_cmd'[0m
+[0.694s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_ikfast_plugins) by extensions ['ignore', 'ignore_ament_install']
+[0.694s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_ikfast_plugins) by extension 'ignore'
+[0.694s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_ikfast_plugins) by extension 'ignore_ament_install'
+[0.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_ikfast_plugins) by extensions ['colcon_pkg']
+[0.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_ikfast_plugins) by extension 'colcon_pkg'
+[0.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_ikfast_plugins) by extensions ['colcon_meta']
+[0.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_ikfast_plugins) by extension 'colcon_meta'
+[0.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_ikfast_plugins) by extensions ['ros']
+[0.695s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_moveit_ikfast_plugins) by extension 'ros'
+[0.696s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_main/roarm_moveit_ikfast_plugins' with type 'ros.ament_cmake' and name 'roarm_moveit_ikfast_plugins'[0m
+[0.696s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.696s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_msgs) by extension 'ignore'
+[0.696s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_msgs) by extension 'ignore_ament_install'
+[0.696s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_msgs) by extensions ['colcon_pkg']
+[0.696s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_msgs) by extension 'colcon_pkg'
+[0.696s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_msgs) by extensions ['colcon_meta']
+[0.696s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_msgs) by extension 'colcon_meta'
+[0.696s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_msgs) by extensions ['ros']
+[0.696s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_msgs) by extension 'ros'
+[0.697s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_main/roarm_msgs' with type 'ros.ament_cmake' and name 'roarm_msgs'[0m
+[0.698s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.698s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_vision) by extension 'ignore'
+[0.698s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_vision) by extension 'ignore_ament_install'
+[0.698s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_vision) by extensions ['colcon_pkg']
+[0.698s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_vision) by extension 'colcon_pkg'
+[0.698s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_vision) by extensions ['colcon_meta']
+[0.698s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_vision) by extension 'colcon_meta'
+[0.698s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_vision) by extensions ['ros']
+[0.698s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_vision) by extension 'ros'
+[0.700s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_main/roarm_vision' with type 'ros.ament_python' and name 'roarm_vision'[0m
+[0.700s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_web_app) by extensions ['ignore', 'ignore_ament_install']
+[0.700s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_web_app) by extension 'ignore'
+[0.700s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_web_app) by extension 'ignore_ament_install'
+[0.700s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_web_app) by extensions ['colcon_pkg']
+[0.700s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_web_app) by extension 'colcon_pkg'
+[0.700s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_web_app) by extensions ['colcon_meta']
+[0.700s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_web_app) by extension 'colcon_meta'
+[0.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_web_app) by extensions ['ros']
+[0.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/roarm_main/roarm_web_app) by extension 'ros'
+[0.701s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/roarm_main/roarm_web_app' with type 'ros.ament_python' and name 'roarm_web_app'[0m
+[0.701s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[0.702s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[0.702s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[0.702s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[0.702s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[0.730s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) check parameters
+[0.730s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) discover
+[0.735s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 467 installed packages in /opt/ros/humble[0m
+[0.737s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) using defaults
+[0.811s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'launch_api' build argument 'cmake_args' from command line to 'None'
+[0.811s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'launch_api' build argument 'cmake_target' from command line to 'None'
+[0.811s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'launch_api' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.811s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'launch_api' build argument 'cmake_clean_cache' from command line to 'False'
+[0.811s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'launch_api' build argument 'cmake_clean_first' from command line to 'False'
+[0.811s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'launch_api' build argument 'cmake_force_configure' from command line to 'False'
+[0.811s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'launch_api' build argument 'ament_cmake_args' from command line to 'None'
+[0.811s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'launch_api' build argument 'catkin_cmake_args' from command line to 'None'
+[0.811s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'launch_api' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.811s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'launch_api' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/launch_api', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/launch_api', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_else/launch_api', 'symlink_install': False, 'test_result_base': None}[0m
+[0.812s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'moveit_servo' build argument 'cmake_args' from command line to 'None'
+[0.812s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'moveit_servo' build argument 'cmake_target' from command line to 'None'
+[0.812s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'moveit_servo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.812s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'moveit_servo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.812s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'moveit_servo' build argument 'cmake_clean_first' from command line to 'False'
+[0.812s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'moveit_servo' build argument 'cmake_force_configure' from command line to 'False'
+[0.812s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'moveit_servo' build argument 'ament_cmake_args' from command line to 'None'
+[0.812s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'moveit_servo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.812s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'moveit_servo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.812s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'moveit_servo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/moveit_servo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/moveit_servo', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_main/moveit_servo', 'symlink_install': False, 'test_result_base': None}[0m
+[0.813s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_description' build argument 'cmake_args' from command line to 'None'
+[0.813s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_description' build argument 'cmake_target' from command line to 'None'
+[0.813s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.813s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.813s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.813s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.813s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.813s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.813s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.813s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'roarm_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/roarm_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/roarm_description', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_description', 'symlink_install': False, 'test_result_base': None}[0m
+[0.814s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_driver' build argument 'cmake_args' from command line to 'None'
+[0.814s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_driver' build argument 'cmake_target' from command line to 'None'
+[0.814s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.814s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[0.814s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_driver' build argument 'cmake_clean_first' from command line to 'False'
+[0.814s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_driver' build argument 'cmake_force_configure' from command line to 'False'
+[0.814s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_driver' build argument 'ament_cmake_args' from command line to 'None'
+[0.814s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[0.814s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.814s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'roarm_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/roarm_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/roarm_driver', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_driver', 'symlink_install': False, 'test_result_base': None}[0m
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_ikfast_plugins' build argument 'cmake_args' from command line to 'None'
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_ikfast_plugins' build argument 'cmake_target' from command line to 'None'
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_ikfast_plugins' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_ikfast_plugins' build argument 'cmake_clean_cache' from command line to 'False'
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_ikfast_plugins' build argument 'cmake_clean_first' from command line to 'False'
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_ikfast_plugins' build argument 'cmake_force_configure' from command line to 'False'
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_ikfast_plugins' build argument 'ament_cmake_args' from command line to 'None'
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_ikfast_plugins' build argument 'catkin_cmake_args' from command line to 'None'
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_ikfast_plugins' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'roarm_moveit_ikfast_plugins' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/roarm_moveit_ikfast_plugins', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_moveit_ikfast_plugins', 'symlink_install': False, 'test_result_base': None}[0m
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_msgs' build argument 'cmake_args' from command line to 'None'
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_msgs' build argument 'cmake_target' from command line to 'None'
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.815s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'roarm_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/roarm_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/roarm_msgs', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_msgs', 'symlink_install': False, 'test_result_base': None}[0m
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_vision' build argument 'cmake_args' from command line to 'None'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_vision' build argument 'cmake_target' from command line to 'None'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_vision' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_vision' build argument 'cmake_clean_cache' from command line to 'False'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_vision' build argument 'cmake_clean_first' from command line to 'False'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_vision' build argument 'cmake_force_configure' from command line to 'False'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_vision' build argument 'ament_cmake_args' from command line to 'None'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_vision' build argument 'catkin_cmake_args' from command line to 'None'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_vision' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.816s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'roarm_vision' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/roarm_vision', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/roarm_vision', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_vision', 'symlink_install': False, 'test_result_base': None}[0m
+[0.817s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.817s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.817s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.817s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.817s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.817s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.817s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.817s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.817s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.817s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'ros2web_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/ros2web_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/ros2web_interfaces', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web_interfaces', 'symlink_install': False, 'test_result_base': None}[0m
+[0.818s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_alexa' build argument 'cmake_args' from command line to 'None'
+[0.818s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_alexa' build argument 'cmake_target' from command line to 'None'
+[0.818s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_alexa' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.818s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_alexa' build argument 'cmake_clean_cache' from command line to 'False'
+[0.818s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_alexa' build argument 'cmake_clean_first' from command line to 'False'
+[0.818s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_alexa' build argument 'cmake_force_configure' from command line to 'False'
+[0.818s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_alexa' build argument 'ament_cmake_args' from command line to 'None'
+[0.818s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_alexa' build argument 'catkin_cmake_args' from command line to 'None'
+[0.818s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_alexa' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.818s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'roarm_alexa' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/roarm_alexa', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/roarm_alexa', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa', 'symlink_install': False, 'test_result_base': None}[0m
+[0.819s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit' build argument 'cmake_args' from command line to 'None'
+[0.819s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit' build argument 'cmake_target' from command line to 'None'
+[0.819s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.819s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit' build argument 'cmake_clean_cache' from command line to 'False'
+[0.819s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit' build argument 'cmake_clean_first' from command line to 'False'
+[0.819s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit' build argument 'cmake_force_configure' from command line to 'False'
+[0.819s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit' build argument 'ament_cmake_args' from command line to 'None'
+[0.819s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit' build argument 'catkin_cmake_args' from command line to 'None'
+[0.819s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.819s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'roarm_moveit' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/roarm_moveit', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/roarm_moveit', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_moveit', 'symlink_install': False, 'test_result_base': None}[0m
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web' build argument 'cmake_args' from command line to 'None'
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web' build argument 'cmake_target' from command line to 'None'
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web' build argument 'cmake_clean_cache' from command line to 'False'
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web' build argument 'cmake_clean_first' from command line to 'False'
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web' build argument 'cmake_force_configure' from command line to 'False'
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web' build argument 'ament_cmake_args' from command line to 'None'
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web' build argument 'catkin_cmake_args' from command line to 'None'
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'ros2web' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/ros2web', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/ros2web', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web', 'symlink_install': False, 'test_result_base': None}[0m
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_cmd' build argument 'cmake_args' from command line to 'None'
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_cmd' build argument 'cmake_target' from command line to 'None'
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_cmd' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.820s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_cmd' build argument 'cmake_clean_cache' from command line to 'False'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_cmd' build argument 'cmake_clean_first' from command line to 'False'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_cmd' build argument 'cmake_force_configure' from command line to 'False'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_cmd' build argument 'ament_cmake_args' from command line to 'None'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_cmd' build argument 'catkin_cmake_args' from command line to 'None'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_moveit_cmd' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'roarm_moveit_cmd' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/roarm_moveit_cmd', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/roarm_moveit_cmd', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_moveit_cmd', 'symlink_install': False, 'test_result_base': None}[0m
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_app' build argument 'cmake_args' from command line to 'None'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_app' build argument 'cmake_target' from command line to 'None'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_app' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_app' build argument 'cmake_clean_cache' from command line to 'False'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_app' build argument 'cmake_clean_first' from command line to 'False'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_app' build argument 'cmake_force_configure' from command line to 'False'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_app' build argument 'ament_cmake_args' from command line to 'None'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_app' build argument 'catkin_cmake_args' from command line to 'None'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_app' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.821s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'ros2web_app' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/ros2web_app', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/ros2web_app', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web_app/ros2web_app', 'symlink_install': False, 'test_result_base': None}[0m
+[0.822s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_example_py' build argument 'cmake_args' from command line to 'None'
+[0.822s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_example_py' build argument 'cmake_target' from command line to 'None'
+[0.822s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_example_py' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.822s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_example_py' build argument 'cmake_clean_cache' from command line to 'False'
+[0.822s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_example_py' build argument 'cmake_clean_first' from command line to 'False'
+[0.822s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_example_py' build argument 'cmake_force_configure' from command line to 'False'
+[0.822s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_example_py' build argument 'ament_cmake_args' from command line to 'None'
+[0.822s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_example_py' build argument 'catkin_cmake_args' from command line to 'None'
+[0.822s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_example_py' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.822s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'ros2web_example_py' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/ros2web_example_py', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/ros2web_example_py', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/examples/ros2web_example_py', 'symlink_install': False, 'test_result_base': None}[0m
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_web_app' build argument 'cmake_args' from command line to 'None'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_web_app' build argument 'cmake_target' from command line to 'None'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_web_app' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_web_app' build argument 'cmake_clean_cache' from command line to 'False'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_web_app' build argument 'cmake_clean_first' from command line to 'False'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_web_app' build argument 'cmake_force_configure' from command line to 'False'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_web_app' build argument 'ament_cmake_args' from command line to 'None'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_web_app' build argument 'catkin_cmake_args' from command line to 'None'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'roarm_web_app' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'roarm_web_app' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/roarm_web_app', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/roarm_web_app', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_web_app', 'symlink_install': False, 'test_result_base': None}[0m
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_widgets' build argument 'cmake_args' from command line to 'None'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_widgets' build argument 'cmake_target' from command line to 'None'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_widgets' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_widgets' build argument 'cmake_clean_cache' from command line to 'False'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_widgets' build argument 'cmake_clean_first' from command line to 'False'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_widgets' build argument 'cmake_force_configure' from command line to 'False'
+[0.823s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_widgets' build argument 'ament_cmake_args' from command line to 'None'
+[0.824s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_widgets' build argument 'catkin_cmake_args' from command line to 'None'
+[0.824s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'ros2web_widgets' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.824s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'ros2web_widgets' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/nishtha/roarm_ws_em0/build/ros2web_widgets', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/nishtha/roarm_ws_em0/install/ros2web_widgets', 'merge_install': False, 'path': '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web_app/examples/ros2web_widgets', 'symlink_install': False, 'test_result_base': None}[0m
+[0.824s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[0.825s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[0.825s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web_interfaces' with build type 'ament_cmake'
+[0.825s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web_interfaces'
+[0.829s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.830s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.830s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.835s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_description' with build type 'ament_cmake'
+[0.835s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_description'
+[0.836s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.836s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.840s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/nishtha/roarm_ws_em0/src/roarm_main/moveit_servo' with build type 'ament_cmake'
+[0.841s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/nishtha/roarm_ws_em0/src/roarm_main/moveit_servo'
+[0.841s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.841s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.846s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_msgs' with build type 'ament_cmake'
+[0.847s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_msgs'
+[0.847s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.848s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.861s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/nishtha/roarm_ws_em0/build/ros2web_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/ros2web_interfaces -- -j4 -l4[0m
+[0.867s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/nishtha/roarm_ws_em0/build/roarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_description -- -j4 -l4[0m
+[0.877s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/nishtha/roarm_ws_em0/build/moveit_servo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/moveit_servo -- -j4 -l4[0m
+[0.885s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/nishtha/roarm_ws_em0/build/roarm_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_msgs -- -j4 -l4[0m
+[0.950s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/nishtha/roarm_ws_em0/build/roarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_description -- -j4 -l4[0m
+[0.975s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/nishtha/roarm_ws_em0/build/roarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_description[0m
+[1.025s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(roarm_description)
+[1.027s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/nishtha/roarm_ws_em0/build/roarm_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_description[0m
+[1.035s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_description' for CMake module files
+[1.035s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_description' for CMake config files
+[1.036s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('roarm_description', 'cmake_prefix_path')
+[1.037s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/hook/cmake_prefix_path.ps1'
+[1.042s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/hook/cmake_prefix_path.dsv'
+[1.043s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/hook/cmake_prefix_path.sh'
+[1.047s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_description/bin'
+[1.047s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_description/lib/pkgconfig/roarm_description.pc'
+[1.047s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_description/lib/python3.10/site-packages'
+[1.048s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_description/bin'
+[1.048s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/package.ps1'
+[1.052s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/package.dsv'
+[1.054s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/package.sh'
+[1.062s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/package.bash'
+[1.064s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/package.zsh'
+[1.068s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/nishtha/roarm_ws_em0/install/roarm_description/share/colcon-core/packages/roarm_description)
+[1.073s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(roarm_description)
+[1.075s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_description' for CMake module files
+[1.075s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_description' for CMake config files
+[1.078s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('roarm_description', 'cmake_prefix_path')
+[1.080s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/hook/cmake_prefix_path.ps1'
+[1.083s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/hook/cmake_prefix_path.dsv'
+[1.084s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/hook/cmake_prefix_path.sh'
+[1.089s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_description/bin'
+[1.089s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_description/lib/pkgconfig/roarm_description.pc'
+[1.091s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_description/lib/python3.10/site-packages'
+[1.092s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_description/bin'
+[1.095s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/package.ps1'
+[1.098s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/package.dsv'
+[1.099s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/package.sh'
+[1.101s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/package.bash'
+[1.103s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/roarm_description/share/roarm_description/package.zsh'
+[1.106s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/nishtha/roarm_ws_em0/install/roarm_description/share/colcon-core/packages/roarm_description)
+[1.107s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_moveit' with build type 'ament_cmake'
+[1.107s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_moveit'
+[1.107s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.107s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[1.134s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_moveit -- -j4 -l4[0m
+[1.619s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/nishtha/roarm_ws_em0/build/moveit_servo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/moveit_servo -- -j4 -l4[0m
+[1.624s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/nishtha/roarm_ws_em0/build/moveit_servo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/moveit_servo[0m
+[1.664s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(moveit_servo)
+[1.664s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo' for CMake module files
+[1.667s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo' for CMake config files
+[1.668s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('moveit_servo', 'cmake_prefix_path')
+[1.668s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/hook/cmake_prefix_path.ps1'
+[1.676s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/nishtha/roarm_ws_em0/build/moveit_servo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/moveit_servo[0m
+[1.677s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/hook/cmake_prefix_path.dsv'
+[1.677s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/hook/cmake_prefix_path.sh'
+[1.678s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo/lib'
+[1.678s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('moveit_servo', 'ld_library_path_lib')
+[1.679s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/hook/ld_library_path_lib.ps1'
+[1.679s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/hook/ld_library_path_lib.dsv'
+[1.680s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/hook/ld_library_path_lib.sh'
+[1.680s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo/bin'
+[1.680s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo/lib/pkgconfig/moveit_servo.pc'
+[1.681s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo/lib/python3.10/site-packages'
+[1.681s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo/bin'
+[1.682s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/package.ps1'
+[1.682s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/package.dsv'
+[1.683s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/package.sh'
+[1.683s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/package.bash'
+[1.684s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/package.zsh'
+[1.684s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/nishtha/roarm_ws_em0/install/moveit_servo/share/colcon-core/packages/moveit_servo)
+[1.685s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(moveit_servo)
+[1.686s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo' for CMake module files
+[1.687s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo' for CMake config files
+[1.688s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('moveit_servo', 'cmake_prefix_path')
+[1.688s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/hook/cmake_prefix_path.ps1'
+[1.690s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/hook/cmake_prefix_path.dsv'
+[1.691s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/hook/cmake_prefix_path.sh'
+[1.694s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo/lib'
+[1.694s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('moveit_servo', 'ld_library_path_lib')
+[1.694s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/hook/ld_library_path_lib.ps1'
+[1.695s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/hook/ld_library_path_lib.dsv'
+[1.696s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/hook/ld_library_path_lib.sh'
+[1.697s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo/bin'
+[1.697s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo/lib/pkgconfig/moveit_servo.pc'
+[1.697s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo/lib/python3.10/site-packages'
+[1.698s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/moveit_servo/bin'
+[1.698s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/package.ps1'
+[1.705s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/package.dsv'
+[1.707s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/package.sh'
+[1.712s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/package.bash'
+[1.713s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/package.zsh'
+[1.713s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/nishtha/roarm_ws_em0/install/moveit_servo/share/colcon-core/packages/moveit_servo)
+[1.715s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/home/nishtha/roarm_ws_em0/src/roarm_else/launch_api' with build type 'ament_python'
+[1.715s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('launch_api', 'ament_prefix_path')
+[1.716s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/launch_api/share/launch_api/hook/ament_prefix_path.ps1'
+[1.718s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/nishtha/roarm_ws_em0/install/launch_api/share/launch_api/hook/ament_prefix_path.dsv'
+[1.718s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/launch_api/share/launch_api/hook/ament_prefix_path.sh'
+[1.719s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.720s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[2.308s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/home/nishtha/roarm_ws_em0/src/roarm_else/launch_api'
+[2.308s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.308s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[2.316s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/nishtha/roarm_ws_em0/build/ros2web_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/ros2web_interfaces -- -j4 -l4[0m
+[2.318s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/nishtha/roarm_ws_em0/build/ros2web_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/ros2web_interfaces[0m
+[2.321s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit' returned '0': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_moveit -- -j4 -l4[0m
+[2.326s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_moveit[0m
+[2.329s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/nishtha/roarm_ws_em0/build/roarm_msgs' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_msgs -- -j4 -l4[0m
+[2.330s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(roarm_msgs)
+[2.331s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_msgs' for CMake module files
+[2.334s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_msgs' for CMake config files
+[2.338s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('roarm_msgs', 'cmake_prefix_path')
+[2.338s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/hook/cmake_prefix_path.ps1'
+[2.339s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/hook/cmake_prefix_path.dsv'
+[2.339s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/hook/cmake_prefix_path.sh'
+[2.349s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_msgs/bin'
+[2.349s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_msgs/lib/pkgconfig/roarm_msgs.pc'
+[2.349s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_msgs/lib/python3.10/site-packages'
+[2.350s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/nishtha/roarm_ws_em0/install/roarm_msgs/bin'
+[2.354s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/package.ps1'
+[2.362s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/package.dsv'
+[2.364s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/package.sh'
+[2.369s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/package.bash'
+[2.372s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/package.zsh'
+[2.378s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/nishtha/roarm_ws_em0/install/roarm_msgs/share/colcon-core/packages/roarm_msgs)
+[2.475s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[2.476s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[2.476s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '2'[0m
+[2.476s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[2.485s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.486s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.486s] [34mcolcon.colcon_notification.desktop_notification[0m [1;30mINFO[0m Sending desktop notification using 'notify2'
+[2.514s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[2.515s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/nishtha/roarm_ws_em0/install/local_setup.ps1'
+[2.518s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/nishtha/roarm_ws_em0/install/_local_setup_util_ps1.py'
+[2.522s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/nishtha/roarm_ws_em0/install/setup.ps1'
+[2.524s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/nishtha/roarm_ws_em0/install/local_setup.sh'
+[2.526s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/nishtha/roarm_ws_em0/install/_local_setup_util_sh.py'
+[2.527s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/nishtha/roarm_ws_em0/install/setup.sh'
+[2.529s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/nishtha/roarm_ws_em0/install/local_setup.bash'
+[2.530s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/nishtha/roarm_ws_em0/install/setup.bash'
+[2.533s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/nishtha/roarm_ws_em0/install/local_setup.zsh'
+[2.534s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/nishtha/roarm_ws_em0/install/setup.zsh'

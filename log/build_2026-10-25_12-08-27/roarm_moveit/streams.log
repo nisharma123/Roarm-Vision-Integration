@@ -1,0 +1,232 @@
+[0.075s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_moveit -- -j4 -l4
+[0.423s] [ 10%] Built target roarm_moveit__rosidl_generator_c
+[0.573s] [ 12%] Built target roarm_moveit__rs
+[0.607s] [ 14%] Built target roarm_moveit__cpp
+[0.684s] [ 25%] Built target roarm_moveit__rosidl_typesupport_fastrtps_c
+[0.775s] [ 35%] Built target roarm_moveit__rosidl_typesupport_c
+[0.783s] [ 45%] Built target roarm_moveit__rosidl_typesupport_introspection_c
+[0.951s] [ 45%] Built target ament_cmake_python_copy_roarm_moveit
+[0.964s] [ 56%] Built target roarm_moveit__rosidl_typesupport_fastrtps_cpp
+[0.999s] [ 66%] Built target roarm_moveit__rosidl_typesupport_introspection_cpp
+[1.051s] [ 77%] Built target roarm_moveit__rosidl_typesupport_cpp
+[1.136s] [ 77%] Built target roarm_moveit
+[1.201s] [ 79%] Built target roarm_moveit__py
+[1.285s] [ 87%] Built target roarm_moveit__rosidl_generator_py
+[1.348s] [ 91%] Built target roarm_moveit__rosidl_typesupport_introspection_c__pyext
+[1.348s] [ 95%] Built target roarm_moveit__rosidl_typesupport_c__pyext
+[1.390s] [100%] Built target roarm_moveit__rosidl_typesupport_fastrtps_c__pyext
+[1.989s] running egg_info
+[1.995s] writing roarm_moveit.egg-info/PKG-INFO
+[1.999s] writing dependency_links to roarm_moveit.egg-info/dependency_links.txt
+[2.000s] writing top-level names to roarm_moveit.egg-info/top_level.txt
+[2.000s] reading manifest file 'roarm_moveit.egg-info/SOURCES.txt'
+[2.000s] writing manifest file 'roarm_moveit.egg-info/SOURCES.txt'
+[2.137s] [100%] Built target ament_cmake_python_build_roarm_moveit_egg
+[2.362s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit' returned '0': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_moveit -- -j4 -l4
+[2.366s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_moveit
+[2.397s] -- Install configuration: ""
+[2.428s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/ament_index/resource_index/rosidl_interfaces/roarm_moveit
+[2.428s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/move_point_cmd.h
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/move_circle_cmd.h
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/get_pose_cmd.h
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__functions.h
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__type_support.h
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__functions.h
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__functions.c
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__type_support.h
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__functions.c
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__type_support.h
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__functions.c
+[2.432s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__struct.h
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__struct.h
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__struct.h
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__functions.h
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/msg
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/msg/rosidl_generator_c__visibility_control.h
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/environment/library_path.sh
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/environment/library_path.dsv
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/lib/libroarm_moveit__rosidl_generator_c.so
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__rosidl_typesupport_fastrtps_c.h
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__rosidl_typesupport_fastrtps_c.h
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__rosidl_typesupport_fastrtps_c.h
+[2.433s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/msg
+[2.434s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.434s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/lib/libroarm_moveit__rosidl_typesupport_fastrtps_c.so
+[2.439s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit
+[2.440s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv
+[2.440s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail
+[2.440s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__type_support.c
+[2.440s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__type_support.c
+[2.440s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__rosidl_typesupport_introspection_c.h
+[2.440s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__type_support.c
+[2.440s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__rosidl_typesupport_introspection_c.h
+[2.440s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__rosidl_typesupport_introspection_c.h
+[2.440s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/msg
+[2.440s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.441s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/lib/libroarm_moveit__rosidl_typesupport_introspection_c.so
+[2.441s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/lib/libroarm_moveit__rosidl_typesupport_c.so
+[2.441s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit
+[2.441s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv
+[2.442s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/move_circle_cmd.hpp
+[2.442s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__struct.hpp
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__struct.hpp
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__builder.hpp
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__struct.hpp
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__builder.hpp
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__type_support.hpp
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__builder.hpp
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__type_support.hpp
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__traits.hpp
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__traits.hpp
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__type_support.hpp
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__traits.hpp
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/get_pose_cmd.hpp
+[2.452s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/move_point_cmd.hpp
+[2.453s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/msg
+[2.453s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.453s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit
+[2.453s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv
+[2.453s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail
+[2.453s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[2.453s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[2.453s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[2.453s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/dds_fastrtps
+[2.453s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/msg
+[2.453s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.453s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/lib/libroarm_moveit__rosidl_typesupport_fastrtps_cpp.so
+[2.453s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit
+[2.457s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv
+[2.457s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail
+[2.457s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__type_support.cpp
+[2.457s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_circle_cmd__rosidl_typesupport_introspection_cpp.hpp
+[2.457s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__rosidl_typesupport_introspection_cpp.hpp
+[2.476s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__type_support.cpp
+[2.476s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/get_pose_cmd__rosidl_typesupport_introspection_cpp.hpp
+[2.476s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/include/roarm_moveit/roarm_moveit/srv/detail/move_point_cmd__type_support.cpp
+[2.476s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/lib/libroarm_moveit__rosidl_typesupport_introspection_cpp.so
+[2.477s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/lib/libroarm_moveit__rosidl_typesupport_cpp.so
+[2.477s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/environment/pythonpath.sh
+[2.477s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/environment/pythonpath.dsv
+[2.477s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit-0.3.0-py3.10.egg-info
+[2.477s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit-0.3.0-py3.10.egg-info/SOURCES.txt
+[2.477s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit-0.3.0-py3.10.egg-info/PKG-INFO
+[2.477s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit-0.3.0-py3.10.egg-info/dependency_links.txt
+[2.477s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit-0.3.0-py3.10.egg-info/top_level.txt
+[2.477s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit
+[2.477s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/roarm_moveit_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.477s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/srv
+[2.477s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/srv/_get_pose_cmd.py
+[2.477s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/srv/_move_point_cmd_s.c
+[2.477s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/srv/_move_point_cmd.py
+[2.477s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/srv/__init__.py
+[2.478s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/srv/_move_circle_cmd.py
+[2.478s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/srv/_move_circle_cmd_s.c
+[2.478s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/srv/_get_pose_cmd_s.c
+[2.478s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/_roarm_moveit_s.ep.rosidl_typesupport_c.c
+[2.478s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/_roarm_moveit_s.ep.rosidl_typesupport_fastrtps_c.c
+[2.478s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/_roarm_moveit_s.ep.rosidl_typesupport_introspection_c.c
+[2.478s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/libroarm_moveit__rosidl_generator_py.so
+[2.478s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/__init__.py
+[2.478s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/roarm_moveit_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.478s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/roarm_moveit_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.577s] Listing '/home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit'...
+[2.577s] Listing '/home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/srv'...
+[2.607s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/roarm_moveit_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[2.607s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/roarm_moveit_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[2.610s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages/roarm_moveit/roarm_moveit_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[2.610s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/lib/libroarm_moveit__rosidl_generator_py.so
+[2.614s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/ament_index/resource_index/rust_packages/roarm_moveit
+[2.614s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/rust
+[2.614s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/rust/src
+[2.614s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/rust/src/srv
+[2.614s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/rust/src/srv/rmw.rs
+[2.614s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/rust/src/lib.rs
+[2.614s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/rust/src/srv.rs
+[2.614s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/rust/Cargo.toml
+[2.615s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/rust/build.rs
+[2.615s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/srv/GetPoseCmd.idl
+[2.615s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/srv/MovePointCmd.idl
+[2.615s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/srv/MoveCircleCmd.idl
+[2.616s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/srv/GetPoseCmd.srv
+[2.617s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/srv/GetPoseCmd_Request.msg
+[2.617s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/srv/GetPoseCmd_Response.msg
+[2.618s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/srv/MovePointCmd.srv
+[2.618s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/srv/MovePointCmd_Request.msg
+[2.618s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/srv/MovePointCmd_Response.msg
+[2.619s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/srv/MoveCircleCmd.srv
+[2.619s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/srv/MoveCircleCmd_Request.msg
+[2.619s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/srv/MoveCircleCmd_Response.msg
+[2.621s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/ament_index/resource_index/package_run_dependencies/roarm_moveit
+[2.621s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/ament_index/resource_index/parent_prefix_path/roarm_moveit
+[2.621s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/environment/ament_prefix_path.sh
+[2.622s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/environment/ament_prefix_path.dsv
+[2.622s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/environment/path.sh
+[2.622s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/environment/path.dsv
+[2.622s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/local_setup.bash
+[2.622s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/local_setup.sh
+[2.624s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/local_setup.zsh
+[2.624s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/local_setup.dsv
+[2.624s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/package.dsv
+[2.626s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/ament_index/resource_index/packages/roarm_moveit
+[2.626s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/export_roarm_moveit__rosidl_generator_cExport.cmake
+[2.626s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/export_roarm_moveit__rosidl_generator_cExport-noconfig.cmake
+[2.626s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/export_roarm_moveit__rosidl_typesupport_fastrtps_cExport.cmake
+[2.626s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/export_roarm_moveit__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[2.627s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/roarm_moveit__rosidl_typesupport_introspection_cExport.cmake
+[2.628s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/roarm_moveit__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.628s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/roarm_moveit__rosidl_typesupport_cExport.cmake
+[2.628s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/roarm_moveit__rosidl_typesupport_cExport-noconfig.cmake
+[2.630s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/export_roarm_moveit__rosidl_generator_cppExport.cmake
+[2.630s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/export_roarm_moveit__rosidl_typesupport_fastrtps_cppExport.cmake
+[2.630s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/export_roarm_moveit__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[2.630s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/roarm_moveit__rosidl_typesupport_introspection_cppExport.cmake
+[2.630s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/roarm_moveit__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.638s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/roarm_moveit__rosidl_typesupport_cppExport.cmake
+[2.638s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/roarm_moveit__rosidl_typesupport_cppExport-noconfig.cmake
+[2.638s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/export_roarm_moveit__rosidl_generator_pyExport.cmake
+[2.638s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/export_roarm_moveit__rosidl_generator_pyExport-noconfig.cmake
+[2.638s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/rosidl_cmake-extras.cmake
+[2.638s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.638s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/ament_cmake_export_libraries-extras.cmake
+[2.638s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/ament_cmake_export_targets-extras.cmake
+[2.638s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.639s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.639s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.641s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[2.642s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/roarm_moveitConfig.cmake
+[2.642s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/cmake/roarm_moveitConfig-version.cmake
+[2.642s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/package.xml
+[2.642s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/launch
+[2.642s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/launch/command_control_moveit_rviz.launch.py
+[2.642s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/launch/moveit_rviz.launch.py
+[2.642s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/launch/interact.launch.py
+[2.643s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/launch/interact_moveit_rviz.launch.py
+[2.644s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/launch/demo.launch.py
+[2.644s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/launch/warehouse_db.launch.py
+[2.644s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/launch/static_virtual_joint_tfs.launch.py
+[2.644s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/launch/move_group.launch.py
+[2.645s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/launch/rsp.launch.py
+[2.645s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/launch/spawn_controllers.launch.py
+[2.645s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/launch/setup_assistant.launch.py
+[2.645s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/config
+[2.645s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/config/moveit_controllers.yaml
+[2.645s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/config/kinematics.yaml
+[2.645s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/config/pilz_cartesian_limits.yaml
+[2.645s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/config/interact.rviz
+[2.645s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/config/ros2_controllers.yaml
+[2.645s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/config/roarm_description.urdf.xacro
+[2.645s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/config/moveit.rviz
+[2.645s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/config/roarm_description.srdf
+[2.645s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/config/initial_positions.yaml
+[2.647s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/config/roarm_description.ros2_control.xacro
+[2.647s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/config/joint_limits.yaml
+[2.647s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/config/sensors_3d.yaml
+[2.647s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_moveit/share/roarm_moveit/.setup_assistant
+[2.660s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit' returned '0': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_moveit

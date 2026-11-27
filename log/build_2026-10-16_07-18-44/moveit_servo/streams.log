@@ -1,0 +1,90 @@
+[0.027s] Invoking command in '/home/nishtha/roarm_ws_em0/build/moveit_servo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/moveit_servo -- -j4 -l4
+[0.201s] [  6%] Built target gtest_main
+[0.222s] [  9%] [32m[1mLinking CXX shared library libservo_controller_input.so[0m
+[0.224s] [ 15%] Built target fake_command_publisher
+[0.273s] [ 21%] Built target gtest
+[0.290s] [ 24%] [32m[1mLinking CXX shared library libmoveit_servo_lib_parameters.so[0m
+[0.985s] [ 30%] Built target moveit_servo_lib_parameters
+[1.106s] [ 33%] [32m[1mLinking CXX executable test_servo_collision[0m
+[1.158s] [ 36%] [32m[1mLinking CXX executable test_servo_integration[0m
+[1.171s] [ 39%] [32m[1mLinking CXX shared library libmoveit_servo_lib.so[0m
+[1.833s] [ 42%] Built target servo_controller_input
+[2.223s] [ 45%] Built target test_servo_integration
+[2.295s] [ 48%] Built target test_servo_collision
+[2.410s] [ 63%] Built target moveit_servo_lib
+[2.519s] [ 66%] [32m[1mLinking CXX shared library libpose_tracking.so[0m
+[2.521s] [ 69%] [32m[1mLinking CXX executable servo_calcs_unit_tests[0m
+[2.529s] [ 72%] [32m[1mLinking CXX shared library libservo_node.so[0m
+[3.289s] [ 75%] Built target servo_node
+[3.383s] [ 78%] [32m[1mLinking CXX executable servo_node_main[0m
+[3.394s] [ 81%] Built target pose_tracking
+[3.504s] [ 84%] [32m[1mLinking CXX executable test_servo_pose_tracking[0m
+[3.505s] [ 87%] [32m[1mLinking CXX executable servo_pose_tracking_demo[0m
+[4.070s] [ 90%] Built target servo_calcs_unit_tests
+[4.460s] [ 93%] Built target servo_node_main
+[4.565s] [ 96%] Built target test_servo_pose_tracking
+[4.753s] [100%] Built target servo_pose_tracking_demo
+[5.036s] Invoked command in '/home/nishtha/roarm_ws_em0/build/moveit_servo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/moveit_servo -- -j4 -l4
+[5.039s] Invoking command in '/home/nishtha/roarm_ws_em0/build/moveit_servo': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/moveit_servo
+[5.055s] -- Install configuration: "Release"
+[5.058s] -- Installing: /home/nishtha/roarm_ws_em0/install/moveit_servo/lib/libmoveit_servo_lib.so.2.5.5
+[5.064s] -- Set runtime path of "/home/nishtha/roarm_ws_em0/install/moveit_servo/lib/libmoveit_servo_lib.so.2.5.5" to ""
+[5.064s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/lib/libmoveit_servo_lib.so
+[5.066s] -- Installing: /home/nishtha/roarm_ws_em0/install/moveit_servo/lib/libmoveit_servo_lib_parameters.so.2.5.5
+[5.066s] -- Set runtime path of "/home/nishtha/roarm_ws_em0/install/moveit_servo/lib/libmoveit_servo_lib_parameters.so.2.5.5" to ""
+[5.066s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/lib/libmoveit_servo_lib_parameters.so
+[5.069s] -- Installing: /home/nishtha/roarm_ws_em0/install/moveit_servo/lib/libpose_tracking.so
+[5.069s] -- Set runtime path of "/home/nishtha/roarm_ws_em0/install/moveit_servo/lib/libpose_tracking.so" to ""
+[5.071s] -- Installing: /home/nishtha/roarm_ws_em0/install/moveit_servo/lib/libservo_node.so
+[5.079s] -- Set runtime path of "/home/nishtha/roarm_ws_em0/install/moveit_servo/lib/libservo_node.so" to ""
+[5.084s] -- Installing: /home/nishtha/roarm_ws_em0/install/moveit_servo/lib/libservo_controller_input.so
+[5.097s] -- Set runtime path of "/home/nishtha/roarm_ws_em0/install/moveit_servo/lib/libservo_controller_input.so" to ""
+[5.097s] -- Installing: /home/nishtha/roarm_ws_em0/install/moveit_servo/lib/moveit_servo/servo_node_main
+[5.100s] -- Set runtime path of "/home/nishtha/roarm_ws_em0/install/moveit_servo/lib/moveit_servo/servo_node_main" to ""
+[5.104s] -- Installing: /home/nishtha/roarm_ws_em0/install/moveit_servo/lib/moveit_servo/servo_pose_tracking_demo
+[5.107s] -- Set runtime path of "/home/nishtha/roarm_ws_em0/install/moveit_servo/lib/moveit_servo/servo_pose_tracking_demo" to ""
+[5.109s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/lib/moveit_servo/fake_command_publisher
+[5.110s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include
+[5.110s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include/moveit_servo
+[5.110s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include/moveit_servo/servo_parameters.h
+[5.111s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include/moveit_servo/status_codes.h
+[5.111s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include/moveit_servo/enforce_limits.hpp
+[5.111s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include/moveit_servo/collision_check.h
+[5.111s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include/moveit_servo/make_shared_from_pool.h
+[5.111s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include/moveit_servo/parameter_descriptor_builder.hpp
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include/moveit_servo/servo_server.h
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include/moveit_servo/servo.h
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include/moveit_servo/servo_calcs.h
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include/moveit_servo/pose_tracking.h
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include/moveit_servo/servo_node.h
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/include/moveit_servo/utilities.h
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/launch
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/launch/servo_control.launch.py
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/launch/demo.launch.py
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/config
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/config/servo_control.rviz
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/config/roarm_simulated_config.yaml
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/config/demo.rviz
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/environment/library_path.sh
+[5.112s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/environment/library_path.dsv
+[5.113s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/ament_index/resource_index/package_run_dependencies/moveit_servo
+[5.113s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/ament_index/resource_index/parent_prefix_path/moveit_servo
+[5.113s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/environment/ament_prefix_path.sh
+[5.113s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/environment/ament_prefix_path.dsv
+[5.113s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/environment/path.sh
+[5.113s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/environment/path.dsv
+[5.113s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/local_setup.bash
+[5.113s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/local_setup.sh
+[5.113s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/local_setup.zsh
+[5.113s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/local_setup.dsv
+[5.113s] -- Installing: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/package.dsv
+[5.115s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/ament_index/resource_index/packages/moveit_servo
+[5.115s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/ament_index/resource_index/rclcpp_components/moveit_servo
+[5.116s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/cmake/export_moveit_servoExport.cmake
+[5.116s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/cmake/export_moveit_servoExport-release.cmake
+[5.116s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/cmake/ament_cmake_export_targets-extras.cmake
+[5.116s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.116s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/cmake/moveit_servoConfig.cmake
+[5.116s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/cmake/moveit_servoConfig-version.cmake
+[5.117s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/moveit_servo/share/moveit_servo/package.xml
+[5.482s] Invoked command in '/home/nishtha/roarm_ws_em0/build/moveit_servo' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/moveit_servo

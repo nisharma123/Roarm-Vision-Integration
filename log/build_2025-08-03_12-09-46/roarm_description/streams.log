@@ -1,0 +1,23 @@
+[0.024s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/nishtha/roarm_ws_em0/src/roarm_main/roarm_description -DCMAKE_INSTALL_PREFIX=/home/nishtha/roarm_ws_em0/install/roarm_description
+[0.150s] -- The C compiler identification is GNU 11.4.0
+[0.254s] -- The CXX compiler identification is GNU 11.4.0
+[0.268s] -- Detecting C compiler ABI info
+[0.363s] -- Detecting C compiler ABI info - done
+[0.376s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.376s] -- Detecting C compile features
+[0.377s] -- Detecting C compile features - done
+[0.383s] -- Detecting CXX compiler ABI info
+[0.496s] -- Detecting CXX compiler ABI info - done
+[0.506s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.507s] -- Detecting CXX compile features
+[0.509s] -- Detecting CXX compile features - done
+[0.511s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.704s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.832s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.938s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.939s] -- Added test 'lint_cmake' to check CMake code style
+[0.939s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.942s] -- Added test 'xmllint' to check XML markup files
+[0.944s] -- Configuring done
+[0.947s] -- Generating done
+[0.950s] -- Build files have been written to: /home/nishtha/roarm_ws_em0/build/roarm_description

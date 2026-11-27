@@ -1,0 +1,23 @@
+[ 12%] Built target roarm_moveit__rosidl_generator_c
+[ 12%] Built target roarm_moveit__rs
+[ 14%] Built target roarm_moveit__cpp
+[ 14%] Built target ament_cmake_python_copy_roarm_moveit
+[ 25%] Built target roarm_moveit__rosidl_typesupport_fastrtps_c
+[ 35%] Built target roarm_moveit__rosidl_typesupport_c
+[ 45%] Built target roarm_moveit__rosidl_typesupport_introspection_c
+[ 56%] Built target roarm_moveit__rosidl_typesupport_fastrtps_cpp
+[ 66%] Built target roarm_moveit__rosidl_typesupport_cpp
+[ 77%] Built target roarm_moveit__rosidl_typesupport_introspection_cpp
+[ 77%] Built target roarm_moveit
+[ 79%] Built target roarm_moveit__py
+[ 87%] Built target roarm_moveit__rosidl_generator_py
+[ 91%] Built target roarm_moveit__rosidl_typesupport_fastrtps_c__pyext
+[ 95%] Built target roarm_moveit__rosidl_typesupport_introspection_c__pyext
+[100%] Built target roarm_moveit__rosidl_typesupport_c__pyext
+running egg_info
+writing roarm_moveit.egg-info/PKG-INFO
+writing dependency_links to roarm_moveit.egg-info/dependency_links.txt
+writing top-level names to roarm_moveit.egg-info/top_level.txt
+reading manifest file 'roarm_moveit.egg-info/SOURCES.txt'
+writing manifest file 'roarm_moveit.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_roarm_moveit_egg

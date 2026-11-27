@@ -1,0 +1,83 @@
+[0.021s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit_ikfast_plugins': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/nishtha/roarm_ws_em0/src/roarm_main/roarm_moveit_ikfast_plugins -DCMAKE_INSTALL_PREFIX=/home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins
+[0.146s] -- The C compiler identification is GNU 11.4.0
+[0.235s] -- The CXX compiler identification is GNU 11.4.0
+[0.242s] -- Detecting C compiler ABI info
+[0.333s] -- Detecting C compiler ABI info - done
+[0.342s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.343s] -- Detecting C compile features
+[0.344s] -- Detecting C compile features - done
+[0.348s] -- Detecting CXX compiler ABI info
+[0.529s] -- Detecting CXX compiler ABI info - done
+[0.551s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.551s] -- Detecting CXX compile features
+[0.554s] -- Detecting CXX compile features - done
+[0.561s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.889s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.014s] -- Found moveit_core: 2.5.9 (/opt/ros/humble/share/moveit_core/cmake)
+[1.448s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[1.628s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[1.791s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.819s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.854s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.919s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.013s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.276s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.286s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.655s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.700s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.813s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.843s] -- Found Threads: TRUE  
+[3.007s] -- Found rclcpp_lifecycle: 16.0.14 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[3.142s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[3.654s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[3.922s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.922s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[5.235s] -- Looking for sgemm_
+[5.457s] -- Looking for sgemm_ - not found
+[5.691s] -- Looking for sgemm_
+[5.907s] -- Looking for sgemm_ - found
+[5.908s] -- Found BLAS: /usr/lib/x86_64-linux-gnu/libblas.so  
+[5.918s] -- Looking for cheev_
+[6.162s] -- Looking for cheev_ - not found
+[6.258s] -- Looking for cheev_
+[6.457s] -- Looking for cheev_ - not found
+[6.461s] -- Looking for cheev_
+[6.650s] -- Looking for cheev_ - found
+[6.651s] -- Found LAPACK: /usr/lib/x86_64-linux-gnu/liblapack.so;/usr/lib/x86_64-linux-gnu/libblas.so  
+[6.757s] -- Configuring done
+[6.805s] -- Generating done
+[6.820s] -- Build files have been written to: /home/nishtha/roarm_ws_em0/build/roarm_moveit_ikfast_plugins
+[6.856s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit_ikfast_plugins' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/nishtha/roarm_ws_em0/src/roarm_main/roarm_moveit_ikfast_plugins -DCMAKE_INSTALL_PREFIX=/home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins
+[6.856s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit_ikfast_plugins': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_moveit_ikfast_plugins -- -j4 -l4
+[6.999s] [ 50%] [32mBuilding CXX object CMakeFiles/roarm_description_hand_moveit_ikfast_plugin.dir/src/roarm_description_hand_ikfast_moveit_plugin.cpp.o[0m
+[31.117s] [100%] [32m[1mLinking CXX shared library libroarm_description_hand_moveit_ikfast_plugin.so[0m
+[31.574s] [100%] Built target roarm_description_hand_moveit_ikfast_plugin
+[31.589s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit_ikfast_plugins' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_moveit_ikfast_plugins -- -j4 -l4
+[31.591s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit_ikfast_plugins': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_moveit_ikfast_plugins
+[31.600s] -- Install configuration: ""
+[31.602s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/lib/libroarm_description_hand_moveit_ikfast_plugin.so
+[31.603s] -- Set runtime path of "/home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/lib/libroarm_description_hand_moveit_ikfast_plugin.so" to ""
+[31.605s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/roarm_description_hand_moveit_ikfast_plugin_description.xml
+[31.605s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/environment/library_path.sh
+[31.605s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/environment/library_path.dsv
+[31.605s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/ament_index/resource_index/package_run_dependencies/roarm_moveit_ikfast_plugins
+[31.605s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/ament_index/resource_index/parent_prefix_path/roarm_moveit_ikfast_plugins
+[31.608s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/environment/ament_prefix_path.sh
+[31.608s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/environment/ament_prefix_path.dsv
+[31.608s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/environment/path.sh
+[31.608s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/environment/path.dsv
+[31.608s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/local_setup.bash
+[31.608s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/local_setup.sh
+[31.608s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/local_setup.zsh
+[31.608s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/local_setup.dsv
+[31.608s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/package.dsv
+[31.608s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/ament_index/resource_index/packages/roarm_moveit_ikfast_plugins
+[31.608s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/ament_index/resource_index/moveit_core__pluginlib__plugin/roarm_moveit_ikfast_plugins
+[31.609s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/cmake/export_roarm_moveit_ikfast_pluginsExport.cmake
+[31.609s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/cmake/export_roarm_moveit_ikfast_pluginsExport-noconfig.cmake
+[31.609s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/cmake/ament_cmake_export_targets-extras.cmake
+[31.609s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/cmake/ament_cmake_export_dependencies-extras.cmake
+[31.609s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/cmake/roarm_moveit_ikfast_pluginsConfig.cmake
+[31.609s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/cmake/roarm_moveit_ikfast_pluginsConfig-version.cmake
+[31.609s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_moveit_ikfast_plugins/share/roarm_moveit_ikfast_plugins/package.xml
+[31.613s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit_ikfast_plugins' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_moveit_ikfast_plugins

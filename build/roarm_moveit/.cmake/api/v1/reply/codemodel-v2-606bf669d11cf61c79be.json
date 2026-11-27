@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-42211287f9e13336e913.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "roarm_moveit__py",
+					"jsonFile" : "directory-roarm_moveit__py-289bbde6b08ef9f9c5c1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/nishtha/roarm_ws_em0/build/roarm_moveit/roarm_moveit__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "roarm_moveit__rs",
+					"jsonFile" : "directory-roarm_moveit__rs-bbedcd854c9c63b029f5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/nishtha/roarm_ws_em0/build/roarm_moveit/roarm_moveit__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "roarm_moveit",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_roarm_moveit_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_roarm_moveit_egg-166e4cd6861c2d8de522.json",
+					"name" : "ament_cmake_python_build_roarm_moveit_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_roarm_moveit::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_roarm_moveit-efceb6bf1797495c60b2.json",
+					"name" : "ament_cmake_python_copy_roarm_moveit",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit-43d95b31d93d24bc5f05.json",
+					"name" : "roarm_moveit",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit__cpp-fec300bdfd11599f599f.json",
+					"name" : "roarm_moveit__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "roarm_moveit__py::@a8f65da24c1b86a39b9f",
+					"jsonFile" : "target-roarm_moveit__py-d59fb29e3b3c2ee1bb92.json",
+					"name" : "roarm_moveit__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit__rosidl_generator_c-2b88f7c17ef9ede8076d.json",
+					"name" : "roarm_moveit__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit__rosidl_generator_py-a13a58cfb81b5e61b27a.json",
+					"name" : "roarm_moveit__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit__rosidl_typesupport_c-b941494befc6ff8df0f0.json",
+					"name" : "roarm_moveit__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit__rosidl_typesupport_c__pyext-efef8ff2dfaa4bfc5cd6.json",
+					"name" : "roarm_moveit__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit__rosidl_typesupport_cpp-9e015cff6d8efe53c607.json",
+					"name" : "roarm_moveit__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit__rosidl_typesupport_fastrtps_c-6a811a1f66b2810e6217.json",
+					"name" : "roarm_moveit__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit__rosidl_typesupport_fastrtps_c__pyext-bdc5d9e8ea5a9bc97e41.json",
+					"name" : "roarm_moveit__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit__rosidl_typesupport_fastrtps_cpp-5e1f907e5f4f9466a51f.json",
+					"name" : "roarm_moveit__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit__rosidl_typesupport_introspection_c-5df87be92de9e98e51b7.json",
+					"name" : "roarm_moveit__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit__rosidl_typesupport_introspection_c__pyext-db9ae4039af8864f0ee3.json",
+					"name" : "roarm_moveit__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit__rosidl_typesupport_introspection_cpp-ade8886427ef38e539dd.json",
+					"name" : "roarm_moveit__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "roarm_moveit__rs::@05863342ccf35cb7c62d",
+					"jsonFile" : "target-roarm_moveit__rs-b84f74d5317c73730eca.json",
+					"name" : "roarm_moveit__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit_uninstall-911d74b5dddfabd44329.json",
+					"name" : "roarm_moveit_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-798302aa626e6209f89e.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/nishtha/roarm_ws_em0/build/roarm_moveit",
+		"source" : "/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_moveit"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

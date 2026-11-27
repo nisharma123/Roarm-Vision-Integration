@@ -1,0 +1,6 @@
+[31mCMake Error at cmake_install.cmake:90 (file):
+  file INSTALL cannot find
+  "/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/launch": No such
+  file or directory.
+
+[0m

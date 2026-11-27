@@ -1,0 +1,26 @@
+[0.030s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_moveit -- -j4 -l4
+[0.169s] [ 12%] Built target roarm_moveit__rosidl_generator_c
+[0.173s] [ 12%] Built target roarm_moveit__rs
+[0.197s] [ 14%] Built target roarm_moveit__cpp
+[0.231s] [ 14%] Built target ament_cmake_python_copy_roarm_moveit
+[0.259s] [ 25%] Built target roarm_moveit__rosidl_typesupport_fastrtps_c
+[0.291s] [ 35%] Built target roarm_moveit__rosidl_typesupport_c
+[0.295s] [ 45%] Built target roarm_moveit__rosidl_typesupport_introspection_c
+[0.316s] [ 56%] Built target roarm_moveit__rosidl_typesupport_fastrtps_cpp
+[0.369s] [ 66%] Built target roarm_moveit__rosidl_typesupport_cpp
+[0.389s] [ 77%] Built target roarm_moveit__rosidl_typesupport_introspection_cpp
+[0.453s] [ 77%] Built target roarm_moveit
+[0.499s] [ 79%] Built target roarm_moveit__py
+[0.532s] [ 87%] Built target roarm_moveit__rosidl_generator_py
+[0.612s] [ 91%] Built target roarm_moveit__rosidl_typesupport_fastrtps_c__pyext
+[0.618s] [ 95%] Built target roarm_moveit__rosidl_typesupport_introspection_c__pyext
+[0.623s] [100%] Built target roarm_moveit__rosidl_typesupport_c__pyext
+[0.853s] running egg_info
+[0.853s] writing roarm_moveit.egg-info/PKG-INFO
+[0.854s] writing dependency_links to roarm_moveit.egg-info/dependency_links.txt
+[0.854s] writing top-level names to roarm_moveit.egg-info/top_level.txt
+[0.857s] reading manifest file 'roarm_moveit.egg-info/SOURCES.txt'
+[0.857s] writing manifest file 'roarm_moveit.egg-info/SOURCES.txt'
+[0.912s] [100%] Built target ament_cmake_python_build_roarm_moveit_egg
+[1.255s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit' returned '0': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_moveit -- -j4 -l4
+[1.256s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_moveit': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_moveit

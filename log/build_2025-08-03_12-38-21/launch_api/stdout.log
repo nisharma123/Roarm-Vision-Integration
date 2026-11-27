@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing launch_api.egg-info/PKG-INFO
+writing dependency_links to launch_api.egg-info/dependency_links.txt
+writing entry points to launch_api.egg-info/entry_points.txt
+writing requirements to launch_api.egg-info/requires.txt
+writing top-level names to launch_api.egg-info/top_level.txt
+reading manifest file 'launch_api.egg-info/SOURCES.txt'
+writing manifest file 'launch_api.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch-api.egg-link (link to .)
+
+Installed /home/nishtha/roarm_ws_em0/build/launch_api
+running symlink_data
+symbolically linking /home/nishtha/roarm_ws_em0/build/launch_api/resource/launch_api -> /home/nishtha/roarm_ws_em0/install/launch_api/share/ament_index/resource_index/packages
+symbolically linking /home/nishtha/roarm_ws_em0/build/launch_api/package.xml -> /home/nishtha/roarm_ws_em0/install/launch_api/share/launch_api

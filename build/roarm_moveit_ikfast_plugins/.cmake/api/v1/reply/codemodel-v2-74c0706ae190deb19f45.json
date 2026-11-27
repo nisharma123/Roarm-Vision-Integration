@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-1f2a4e94f23bf7e7c707.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "roarm_moveit_ikfast_plugins",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_description_hand_moveit_ikfast_plugin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_description_hand_moveit_ikfast_plugin-e6ac4d8c3ec7473c6385.json",
+					"name" : "roarm_description_hand_moveit_ikfast_plugin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "roarm_moveit_ikfast_plugins_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-roarm_moveit_ikfast_plugins_uninstall-a8203741f183006e651d.json",
+					"name" : "roarm_moveit_ikfast_plugins_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-ab4b1656a49c4d8723b6.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/nishtha/roarm_ws_em0/build/roarm_moveit_ikfast_plugins",
+		"source" : "/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_moveit_ikfast_plugins"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from roarm_msgs/action/RoarmTask.action
+// generated code does not contain a copyright notice
+
+
+module roarm_msgs {
+  module action {
+    @verbatim (language="comment", text=
+      "Goal")
+    struct RoarmTask_Goal {
+      int32 task_number;
+    };
+    @verbatim (language="comment", text=
+      "Result")
+    struct RoarmTask_Result {
+      boolean success;
+    };
+    @verbatim (language="comment", text=
+      "Feedback")
+    struct RoarmTask_Feedback {
+      int32 percentage;
+    };
+  };
+};

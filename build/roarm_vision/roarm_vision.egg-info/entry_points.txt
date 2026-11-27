@@ -1,0 +1,5 @@
+[console_scripts]
+arm_controller_node = roarm_vision.arm_controller_node:main
+face_tracker_node = roarm_vision.face_tracker_node:main
+json_bridge_node = roarm_vision.json_bridge_node:main
+

@@ -1,0 +1,8 @@
+setup.py
+roarm_alexa/__init__.py
+roarm_alexa/alexa_interface.py
+roarm_alexa/task_server.py
+roarm_alexa.egg-info/PKG-INFO
+roarm_alexa.egg-info/SOURCES.txt
+roarm_alexa.egg-info/dependency_links.txt
+roarm_alexa.egg-info/top_level.txt

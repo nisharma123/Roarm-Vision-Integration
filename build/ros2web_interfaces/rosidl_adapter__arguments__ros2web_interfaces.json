@@ -1,0 +1,13 @@
+{
+  "package_name": "ros2web_interfaces",
+  "non_idl_tuples": [
+    "/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web_interfaces:msg/BodyPart.msg",
+    "/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web_interfaces:msg/ContentType.msg",
+    "/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web_interfaces:msg/HTTPStatusCode.msg",
+    "/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web_interfaces:msg/WSMsgData.msg",
+    "/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web_interfaces:msg/WSMsgType.msg",
+    "/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web_interfaces:msg/WSMsg.msg",
+    "/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web_interfaces:srv/HTTP.srv",
+    "/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web_interfaces:srv/WS.srv"
+  ]
+}

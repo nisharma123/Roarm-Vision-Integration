@@ -1,0 +1,21 @@
+[2.226s] Invoking command in '/home/nishtha/roarm_ws_em0/src/roarm_else/launch_api': PYTHONPATH=/home/nishtha/roarm_ws_em0/build/launch_api/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/launch_api build --build-base /home/nishtha/roarm_ws_em0/build/launch_api/build install --record /home/nishtha/roarm_ws_em0/build/launch_api/install.log --install-scripts $base/lib/launch_api --single-version-externally-managed install_data
+[2.942s] running egg_info
+[2.943s] writing ../../../build/launch_api/launch_api.egg-info/PKG-INFO
+[2.943s] writing dependency_links to ../../../build/launch_api/launch_api.egg-info/dependency_links.txt
+[2.944s] writing entry points to ../../../build/launch_api/launch_api.egg-info/entry_points.txt
+[2.944s] writing requirements to ../../../build/launch_api/launch_api.egg-info/requires.txt
+[2.944s] writing top-level names to ../../../build/launch_api/launch_api.egg-info/top_level.txt
+[2.948s] reading manifest file '../../../build/launch_api/launch_api.egg-info/SOURCES.txt'
+[2.948s] adding license file 'LICENSE'
+[2.948s] writing manifest file '../../../build/launch_api/launch_api.egg-info/SOURCES.txt'
+[2.948s] running build
+[2.948s] running build_py
+[2.950s] running install
+[2.950s] running install_lib
+[2.956s] running install_data
+[2.956s] running install_egg_info
+[2.956s] removing '/home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api-0.0.0-py3.10.egg-info' (and everything under it)
+[2.956s] Copying ../../../build/launch_api/launch_api.egg-info to /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api-0.0.0-py3.10.egg-info
+[2.957s] running install_scripts
+[2.985s] writing list of installed files to '/home/nishtha/roarm_ws_em0/build/launch_api/install.log'
+[3.367s] Invoked command in '/home/nishtha/roarm_ws_em0/src/roarm_else/launch_api' returned '0': PYTHONPATH=/home/nishtha/roarm_ws_em0/build/launch_api/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/launch_api build --build-base /home/nishtha/roarm_ws_em0/build/launch_api/build install --record /home/nishtha/roarm_ws_em0/build/launch_api/install.log --install-scripts $base/lib/launch_api --single-version-externally-managed install_data

@@ -1,0 +1,4 @@
+Invoking command in '/home/nishtha/roarm_ws_em0/build/ros2web_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/ros2web_interfaces -- -j4 -l4
+Invoked command in '/home/nishtha/roarm_ws_em0/build/ros2web_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/ros2web_interfaces -- -j4 -l4
+Invoking command in '/home/nishtha/roarm_ws_em0/build/ros2web_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/ros2web_interfaces
+Invoked command in '/home/nishtha/roarm_ws_em0/build/ros2web_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/ros2web_interfaces

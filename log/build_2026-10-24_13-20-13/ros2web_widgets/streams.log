@@ -1,0 +1,21 @@
+[3.043s] Invoking command in '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web_app/examples/ros2web_widgets': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_app:/home/nishtha/roarm_ws_em0/install/ros2web:/home/nishtha/roarm_ws_em0/install/ros2web_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/build/ros2web_widgets/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/ros2web_widgets/lib/python3.10/site-packages:/home/nishtha/roarm_ws_em0/install/ros2web_app/lib/python3.10/site-packages:/home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages:/home/nishtha/roarm_ws_em0/install/ros2web_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/ros2web_widgets build --build-base /home/nishtha/roarm_ws_em0/build/ros2web_widgets/build install --record /home/nishtha/roarm_ws_em0/build/ros2web_widgets/install.log --install-scripts $base/lib/ros2web_widgets --single-version-externally-managed install_data
+[4.139s] running egg_info
+[4.141s] writing ../../../../../build/ros2web_widgets/ros2web_widgets.egg-info/PKG-INFO
+[4.142s] writing dependency_links to ../../../../../build/ros2web_widgets/ros2web_widgets.egg-info/dependency_links.txt
+[4.143s] writing entry points to ../../../../../build/ros2web_widgets/ros2web_widgets.egg-info/entry_points.txt
+[4.143s] writing requirements to ../../../../../build/ros2web_widgets/ros2web_widgets.egg-info/requires.txt
+[4.144s] writing top-level names to ../../../../../build/ros2web_widgets/ros2web_widgets.egg-info/top_level.txt
+[4.148s] reading manifest file '../../../../../build/ros2web_widgets/ros2web_widgets.egg-info/SOURCES.txt'
+[4.149s] writing manifest file '../../../../../build/ros2web_widgets/ros2web_widgets.egg-info/SOURCES.txt'
+[4.149s] running build
+[4.150s] running build_py
+[4.151s] running install
+[4.152s] running install_lib
+[4.155s] running install_data
+[4.155s] running install_egg_info
+[4.158s] removing '/home/nishtha/roarm_ws_em0/install/ros2web_widgets/lib/python3.10/site-packages/ros2web_widgets-0.0.0-py3.10.egg-info' (and everything under it)
+[4.162s] Copying ../../../../../build/ros2web_widgets/ros2web_widgets.egg-info to /home/nishtha/roarm_ws_em0/install/ros2web_widgets/lib/python3.10/site-packages/ros2web_widgets-0.0.0-py3.10.egg-info
+[4.165s] running install_scripts
+[4.194s] Installing widgets script to /home/nishtha/roarm_ws_em0/install/ros2web_widgets/lib/ros2web_widgets
+[4.195s] writing list of installed files to '/home/nishtha/roarm_ws_em0/build/ros2web_widgets/install.log'
+[4.273s] Invoked command in '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web_app/examples/ros2web_widgets' returned '0': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_app:/home/nishtha/roarm_ws_em0/install/ros2web:/home/nishtha/roarm_ws_em0/install/ros2web_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/build/ros2web_widgets/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/ros2web_widgets/lib/python3.10/site-packages:/home/nishtha/roarm_ws_em0/install/ros2web_app/lib/python3.10/site-packages:/home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages:/home/nishtha/roarm_ws_em0/install/ros2web_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/ros2web_widgets build --build-base /home/nishtha/roarm_ws_em0/build/ros2web_widgets/build install --record /home/nishtha/roarm_ws_em0/build/ros2web_widgets/install.log --install-scripts $base/lib/ros2web_widgets --single-version-externally-managed install_data

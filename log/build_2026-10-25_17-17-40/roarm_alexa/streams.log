@@ -1,0 +1,55 @@
+[0.037s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_alexa': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_msgs:/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_msgs:/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/lib:/home/nishtha/roarm_ws_em0/install/roarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages:/home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_alexa -- -j4 -l4
+[0.165s] [35m[1mConsolidate compiler generated dependencies of target task_server[0m
+[0.228s] [ 25%] [32mBuilding CXX object CMakeFiles/task_server.dir/src/task_server.cpp.o[0m
+[0.229s] [ 75%] Built target task_server_node
+[0.235s] [ 75%] Built target ament_cmake_python_copy_roarm_alexa
+[0.847s] running egg_info
+[0.848s] writing roarm_alexa.egg-info/PKG-INFO
+[0.850s] writing dependency_links to roarm_alexa.egg-info/dependency_links.txt
+[0.851s] writing top-level names to roarm_alexa.egg-info/top_level.txt
+[0.853s] reading manifest file 'roarm_alexa.egg-info/SOURCES.txt'
+[0.853s] writing manifest file 'roarm_alexa.egg-info/SOURCES.txt'
+[0.897s] [ 75%] Built target ament_cmake_python_build_roarm_alexa_egg
+[12.325s] [100%] [32m[1mLinking CXX shared library libtask_server.so[0m
+[12.656s] [100%] Built target task_server
+[12.671s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_alexa' returned '0': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_msgs:/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_msgs:/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/lib:/home/nishtha/roarm_ws_em0/install/roarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages:/home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_alexa -- -j4 -l4
+[12.673s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_alexa': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_msgs:/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_msgs:/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/lib:/home/nishtha/roarm_ws_em0/install/roarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages:/home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_alexa
+[12.682s] -- Install configuration: ""
+[12.683s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/lib/roarm_alexa/task_server_node
+[12.683s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/environment/pythonpath.sh
+[12.683s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/environment/pythonpath.dsv
+[12.683s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa-0.0.0-py3.10.egg-info
+[12.683s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa-0.0.0-py3.10.egg-info/SOURCES.txt
+[12.684s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa-0.0.0-py3.10.egg-info/PKG-INFO
+[12.684s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa-0.0.0-py3.10.egg-info/dependency_links.txt
+[12.684s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa-0.0.0-py3.10.egg-info/top_level.txt
+[12.684s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa
+[12.684s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa/task_server.py
+[12.684s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa/__init__.py
+[12.684s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa/alexa_interface.py
+[12.724s] Listing '/home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa'...
+[12.732s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/launch
+[12.732s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/launch/remote_interface.launch.py
+[12.732s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/lib/libtask_server.so
+[12.733s] -- Set runtime path of "/home/nishtha/roarm_ws_em0/install/roarm_alexa/lib/libtask_server.so" to ""
+[12.733s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/launch
+[12.733s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/launch/remote_interface.launch.py
+[12.733s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/lib/roarm_alexa/alexa_interface.py
+[12.733s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/lib/roarm_alexa/task_server.py
+[12.734s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/ament_index/resource_index/package_run_dependencies/roarm_alexa
+[12.734s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/ament_index/resource_index/parent_prefix_path/roarm_alexa
+[12.734s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/environment/ament_prefix_path.sh
+[12.734s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/environment/ament_prefix_path.dsv
+[12.734s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/environment/path.sh
+[12.734s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/environment/path.dsv
+[12.734s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/local_setup.bash
+[12.734s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/local_setup.sh
+[12.734s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/local_setup.zsh
+[12.735s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/local_setup.dsv
+[12.735s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/package.dsv
+[12.735s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/ament_index/resource_index/packages/roarm_alexa
+[12.735s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/ament_index/resource_index/rclcpp_components/roarm_alexa
+[12.735s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/cmake/roarm_alexaConfig.cmake
+[12.735s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/cmake/roarm_alexaConfig-version.cmake
+[12.735s] -- Up-to-date: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/package.xml
+[12.737s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_alexa' returned '0': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_msgs:/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_msgs:/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/lib:/home/nishtha/roarm_ws_em0/install/roarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages:/home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_alexa

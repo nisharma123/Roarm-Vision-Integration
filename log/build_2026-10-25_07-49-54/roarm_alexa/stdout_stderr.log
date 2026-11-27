@@ -1,0 +1,41 @@
+[35m[1mConsolidate compiler generated dependencies of target task_server[0m
+[  0%] Built target ament_cmake_python_copy_roarm_alexa
+[ 50%] Built target task_server_node
+[ 75%] [32mBuilding CXX object CMakeFiles/task_server.dir/src/task_server.cpp.o[0m
+running egg_info
+writing roarm_alexa.egg-info/PKG-INFO
+writing dependency_links to roarm_alexa.egg-info/dependency_links.txt
+writing top-level names to roarm_alexa.egg-info/top_level.txt
+reading manifest file 'roarm_alexa.egg-info/SOURCES.txt'
+writing manifest file 'roarm_alexa.egg-info/SOURCES.txt'
+[ 75%] Built target ament_cmake_python_build_roarm_alexa_egg
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:[m[K In member function ‘[01m[Kvoid roarm_alexa::TaskServer::execute(std::shared_ptr<rclcpp_action::ServerGoalHandle<roarm_msgs::action::RoarmTask> >)[m[K’:
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:73:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kstart_tracking_pub_[m[K’ was not declared in this scope
+   73 |       if (![01;31m[Kstart_tracking_pub_[m[K)
+      |            [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:75:69:[m[K [01;31m[Kerror: [m[K‘[01m[KBool[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   75 |         start_tracking_pub_ = this->create_publisher<std_msgs::msg::[01;31m[KBool[m[K>("/start_tracking", 10);
+      |                                                                     [01;31m[K^~~~[m[K
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:75:74:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kroarm_alexa::TaskServer::create_publisher<<expression error> >(const char [16], int)[m[K’
+   75 |         start_tracking_pub_ = [01;31m[Kthis->create_publisher<std_msgs::msg::Bool>("/start_tracking", 10)[m[K;
+      |                               [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+  195 |   [01;36m[Kcreate_publisher[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:75:74:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   75 |         start_tracking_pub_ = [01;31m[Kthis->create_publisher<std_msgs::msg::Bool>("/start_tracking", 10)[m[K;
+      |                               [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:77:33:[m[K [01;31m[Kerror: [m[K‘[01m[KBool[m[K’ is not a member of ‘[01m[Kstd_msgs::msg[m[K’
+   77 |       auto msg = std_msgs::msg::[01;31m[KBool[m[K();
+      |                                 [01;31m[K^~~~[m[K
+[01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:79:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kstart_tracking_pub_[m[K’ was not declared in this scope
+   79 |       [01;31m[Kstart_tracking_pub_[m[K->publish(msg);
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/task_server.dir/build.make:76: CMakeFiles/task_server.dir/src/task_server.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:142: CMakeFiles/task_server.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "roarm_moveit__rs",
+		"source" : "/home/nishtha/roarm_ws_em0/build/roarm_moveit/roarm_moveit__rs"
+	}
+}

@@ -1,0 +1,81 @@
+[0.025s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_alexa': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_alexa -- -j4 -l4
+[0.103s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.431s] -- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)
+[0.431s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.521s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.528s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.561s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.622s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.692s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.859s] -- Found rmw_implementation_cmake: 6.1.3 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.862s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.073s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.300s] -- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)
+[1.424s] -- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)
+[1.524s] -- Found roarm_msgs: 0.0.0 (/home/nishtha/roarm_ws_em0/install/roarm_msgs/share/roarm_msgs/cmake)
+[1.598s] -- Found moveit_ros_planning_interface: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[1.659s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[2.007s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[2.039s] -- Found parameter_traits: 0.7.5 (/opt/ros/humble/share/parameter_traits/cmake)
+[2.048s] -- Found rclcpp_lifecycle: 16.0.19 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[2.122s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[2.165s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.330s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[2.415s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[2.461s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[2.647s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.769s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.769s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/include>
+[2.769s] -- Configured cppcheck exclude dirs and/or files: 
+[2.775s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.775s] -- Added test 'lint_cmake' to check CMake code style
+[2.775s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.776s] -- Added test 'uncrustify' to check C / C++ code style
+[2.777s] -- Configured uncrustify additional arguments: 
+[2.777s] -- Added test 'xmllint' to check XML markup files
+[2.778s] -- Configuring done
+[2.875s] -- Generating done
+[2.899s] -- Build files have been written to: /home/nishtha/roarm_ws_em0/build/roarm_alexa
+[2.997s] [ 25%] [32mBuilding CXX object CMakeFiles/task_server.dir/src/task_server.cpp.o[0m
+[3.015s] [ 50%] [32mBuilding CXX object CMakeFiles/task_server_node.dir/rclcpp_components/node_main_task_server_node.cpp.o[0m
+[3.036s] [ 50%] Built target ament_cmake_python_copy_roarm_alexa
+[4.225s] running egg_info
+[4.226s] creating roarm_alexa.egg-info
+[4.226s] writing roarm_alexa.egg-info/PKG-INFO
+[4.226s] writing dependency_links to roarm_alexa.egg-info/dependency_links.txt
+[4.226s] writing top-level names to roarm_alexa.egg-info/top_level.txt
+[4.227s] writing manifest file 'roarm_alexa.egg-info/SOURCES.txt'
+[4.244s] reading manifest file 'roarm_alexa.egg-info/SOURCES.txt'
+[4.244s] writing manifest file 'roarm_alexa.egg-info/SOURCES.txt'
+[4.359s] [ 50%] Built target ament_cmake_python_build_roarm_alexa_egg
+[9.472s] [ 75%] [32m[1mLinking CXX executable task_server_node[0m
+[9.713s] [ 75%] Built target task_server_node
+[16.080s] [100%] [32m[1mLinking CXX shared library libtask_server.so[0m
+[16.541s] [100%] Built target task_server
+[16.557s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_alexa' returned '0': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_alexa -- -j4 -l4
+[16.559s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_alexa': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_alexa
+[16.568s] -- Install configuration: ""
+[16.568s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/lib/roarm_alexa/task_server_node
+[16.570s] -- Set runtime path of "/home/nishtha/roarm_ws_em0/install/roarm_alexa/lib/roarm_alexa/task_server_node" to ""
+[16.570s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/environment/pythonpath.sh
+[16.570s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/share/roarm_alexa/environment/pythonpath.dsv
+[16.570s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa-0.0.0-py3.10.egg-info
+[16.570s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa-0.0.0-py3.10.egg-info/SOURCES.txt
+[16.570s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa-0.0.0-py3.10.egg-info/PKG-INFO
+[16.571s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa-0.0.0-py3.10.egg-info/dependency_links.txt
+[16.571s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa-0.0.0-py3.10.egg-info/top_level.txt
+[16.571s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa
+[16.571s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa/task_server.py
+[16.571s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa/__init__.py
+[16.571s] -- Installing: /home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa/alexa_interface.py
+[16.618s] Listing '/home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa'...
+[16.618s] Compiling '/home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa/__init__.py'...
+[16.618s] Compiling '/home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa/alexa_interface.py'...
+[16.618s] Compiling '/home/nishtha/roarm_ws_em0/install/roarm_alexa/local/lib/python3.10/dist-packages/roarm_alexa/task_server.py'...
+[16.625s] [31mCMake Error at cmake_install.cmake:90 (file):
+[16.625s]   file INSTALL cannot find
+[16.625s]   "/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/launch": No such
+[16.625s]   file or directory.
+[16.625s] 
+[16.625s] [0m
+[16.627s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_alexa' returned '1': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/nishtha/roarm_ws_em0/build/roarm_alexa

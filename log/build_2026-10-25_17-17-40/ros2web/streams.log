@@ -1,0 +1,20 @@
+[2.730s] Invoking command in '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/build/ros2web/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages:/home/nishtha/roarm_ws_em0/install/ros2web_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/ros2web build --build-base /home/nishtha/roarm_ws_em0/build/ros2web/build install --record /home/nishtha/roarm_ws_em0/build/ros2web/install.log --install-scripts $base/lib/ros2web --single-version-externally-managed install_data
+[3.789s] running egg_info
+[3.794s] writing ../../../../build/ros2web/ros2web.egg-info/PKG-INFO
+[3.795s] writing dependency_links to ../../../../build/ros2web/ros2web.egg-info/dependency_links.txt
+[3.795s] writing entry points to ../../../../build/ros2web/ros2web.egg-info/entry_points.txt
+[3.795s] writing requirements to ../../../../build/ros2web/ros2web.egg-info/requires.txt
+[3.796s] writing top-level names to ../../../../build/ros2web/ros2web.egg-info/top_level.txt
+[3.803s] reading manifest file '../../../../build/ros2web/ros2web.egg-info/SOURCES.txt'
+[3.807s] writing manifest file '../../../../build/ros2web/ros2web.egg-info/SOURCES.txt'
+[3.808s] running build
+[3.812s] running build_py
+[3.813s] running install
+[3.814s] running install_lib
+[3.821s] running install_data
+[3.823s] running install_egg_info
+[3.833s] removing '/home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web-0.0.1-py3.10.egg-info' (and everything under it)
+[3.834s] Copying ../../../../build/ros2web/ros2web.egg-info to /home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages/ros2web-0.0.1-py3.10.egg-info
+[3.834s] running install_scripts
+[3.925s] writing list of installed files to '/home/nishtha/roarm_ws_em0/build/ros2web/install.log'
+[3.998s] Invoked command in '/home/nishtha/roarm_ws_em0/src/roarm_else/ros2web-ros2/ros2web' returned '0': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/ros2web_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/build/ros2web/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/ros2web/lib/python3.10/site-packages:/home/nishtha/roarm_ws_em0/install/ros2web_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/ros2web build --build-base /home/nishtha/roarm_ws_em0/build/ros2web/build install --record /home/nishtha/roarm_ws_em0/build/ros2web/install.log --install-scripts $base/lib/ros2web --single-version-externally-managed install_data

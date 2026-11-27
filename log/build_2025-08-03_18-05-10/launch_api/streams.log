@@ -1,0 +1,52 @@
+[1.117s] Invoking command in '/home/nishtha/roarm_ws_em0/build/launch_api': PYTHONPATH=/home/nishtha/roarm_ws_em0/build/launch_api/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/nishtha/roarm_ws_em0/build/launch_api/build
+[1.498s] running develop
+[1.762s] Removing /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch-api.egg-link (link to .)
+[1.823s] Invoked command in '/home/nishtha/roarm_ws_em0/build/launch_api' returned '0': PYTHONPATH=/home/nishtha/roarm_ws_em0/build/launch_api/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/nishtha/roarm_ws_em0/build/launch_api/build
+[1.825s] Invoking command in '/home/nishtha/roarm_ws_em0/src/roarm_else/launch_api': PYTHONPATH=/home/nishtha/roarm_ws_em0/build/launch_api/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/launch_api build --build-base /home/nishtha/roarm_ws_em0/build/launch_api/build install --record /home/nishtha/roarm_ws_em0/build/launch_api/install.log --single-version-externally-managed install_data --force
+[2.240s] running egg_info
+[2.241s] writing ../../../build/launch_api/launch_api.egg-info/PKG-INFO
+[2.242s] writing dependency_links to ../../../build/launch_api/launch_api.egg-info/dependency_links.txt
+[2.242s] writing entry points to ../../../build/launch_api/launch_api.egg-info/entry_points.txt
+[2.242s] writing requirements to ../../../build/launch_api/launch_api.egg-info/requires.txt
+[2.242s] writing top-level names to ../../../build/launch_api/launch_api.egg-info/top_level.txt
+[2.245s] reading manifest file '../../../build/launch_api/launch_api.egg-info/SOURCES.txt'
+[2.245s] adding license file 'LICENSE'
+[2.246s] writing manifest file '../../../build/launch_api/launch_api.egg-info/SOURCES.txt'
+[2.246s] running build
+[2.246s] running build_py
+[2.248s] running install
+[2.248s] running install_lib
+[2.249s] creating /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api
+[2.249s] copying /home/nishtha/roarm_ws_em0/build/launch_api/build/lib/launch_api/service.py -> /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api
+[2.250s] copying /home/nishtha/roarm_ws_em0/build/launch_api/build/lib/launch_api/process_proxy.py -> /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api
+[2.250s] creating /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/actions
+[2.250s] copying /home/nishtha/roarm_ws_em0/build/launch_api/build/lib/launch_api/actions/process_manager.py -> /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/actions
+[2.250s] copying /home/nishtha/roarm_ws_em0/build/launch_api/build/lib/launch_api/actions/__init__.py -> /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/actions
+[2.250s] copying /home/nishtha/roarm_ws_em0/build/launch_api/build/lib/launch_api/actions/process.py -> /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/actions
+[2.250s] creating /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/events
+[2.251s] copying /home/nishtha/roarm_ws_em0/build/launch_api/build/lib/launch_api/events/execution_process.py -> /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/events
+[2.251s] copying /home/nishtha/roarm_ws_em0/build/launch_api/build/lib/launch_api/events/__init__.py -> /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/events
+[2.251s] creating /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/utilities
+[2.251s] copying /home/nishtha/roarm_ws_em0/build/launch_api/build/lib/launch_api/utilities/node_wrapper.py -> /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/utilities
+[2.251s] copying /home/nishtha/roarm_ws_em0/build/launch_api/build/lib/launch_api/utilities/logger.py -> /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/utilities
+[2.252s] copying /home/nishtha/roarm_ws_em0/build/launch_api/build/lib/launch_api/utilities/__init__.py -> /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/utilities
+[2.252s] copying /home/nishtha/roarm_ws_em0/build/launch_api/build/lib/launch_api/__init__.py -> /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api
+[2.253s] byte-compiling /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/service.py to service.cpython-310.pyc
+[2.256s] byte-compiling /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/process_proxy.py to process_proxy.cpython-310.pyc
+[2.257s] byte-compiling /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/actions/process_manager.py to process_manager.cpython-310.pyc
+[2.257s] byte-compiling /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/actions/__init__.py to __init__.cpython-310.pyc
+[2.257s] byte-compiling /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/actions/process.py to process.cpython-310.pyc
+[2.259s] byte-compiling /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/events/execution_process.py to execution_process.cpython-310.pyc
+[2.259s] byte-compiling /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/events/__init__.py to __init__.cpython-310.pyc
+[2.259s] byte-compiling /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/utilities/node_wrapper.py to node_wrapper.cpython-310.pyc
+[2.260s] byte-compiling /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/utilities/logger.py to logger.cpython-310.pyc
+[2.260s] byte-compiling /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/utilities/__init__.py to __init__.cpython-310.pyc
+[2.260s] byte-compiling /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api/__init__.py to __init__.cpython-310.pyc
+[2.261s] running install_data
+[2.261s] copying resource/launch_api -> /home/nishtha/roarm_ws_em0/install/launch_api/share/ament_index/resource_index/packages
+[2.261s] copying package.xml -> /home/nishtha/roarm_ws_em0/install/launch_api/share/launch_api
+[2.262s] running install_egg_info
+[2.264s] Copying ../../../build/launch_api/launch_api.egg-info to /home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages/launch_api-0.0.0-py3.10.egg-info
+[2.265s] running install_scripts
+[2.291s] writing list of installed files to '/home/nishtha/roarm_ws_em0/build/launch_api/install.log'
+[2.318s] Invoked command in '/home/nishtha/roarm_ws_em0/src/roarm_else/launch_api' returned '0': PYTHONPATH=/home/nishtha/roarm_ws_em0/build/launch_api/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/launch_api/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/launch_api build --build-base /home/nishtha/roarm_ws_em0/build/launch_api/build install --record /home/nishtha/roarm_ws_em0/build/launch_api/install.log --single-version-externally-managed install_data --force

@@ -1,0 +1,6 @@
+{
+  "package_name": "roarm_msgs",
+  "non_idl_tuples": [
+    "/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_msgs:action/RoarmTask.action"
+  ]
+}

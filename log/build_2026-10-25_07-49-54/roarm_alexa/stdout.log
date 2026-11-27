@@ -1,0 +1,11 @@
+[35m[1mConsolidate compiler generated dependencies of target task_server[0m
+[  0%] Built target ament_cmake_python_copy_roarm_alexa
+[ 50%] Built target task_server_node
+[ 75%] [32mBuilding CXX object CMakeFiles/task_server.dir/src/task_server.cpp.o[0m
+running egg_info
+writing roarm_alexa.egg-info/PKG-INFO
+writing dependency_links to roarm_alexa.egg-info/dependency_links.txt
+writing top-level names to roarm_alexa.egg-info/top_level.txt
+reading manifest file 'roarm_alexa.egg-info/SOURCES.txt'
+writing manifest file 'roarm_alexa.egg-info/SOURCES.txt'
+[ 75%] Built target ament_cmake_python_build_roarm_alexa_egg

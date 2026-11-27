@@ -1,0 +1,24 @@
+[1.670s] Invoking command in '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_vision': PYTHONPATH=/home/nishtha/roarm_ws_em0/build/roarm_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/roarm_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/roarm_vision build --build-base /home/nishtha/roarm_ws_em0/build/roarm_vision/build install --record /home/nishtha/roarm_ws_em0/build/roarm_vision/install.log --install-scripts $base/lib/roarm_vision --single-version-externally-managed install_data
+[2.037s] running egg_info
+[2.038s] writing ../../../build/roarm_vision/roarm_vision.egg-info/PKG-INFO
+[2.041s] writing dependency_links to ../../../build/roarm_vision/roarm_vision.egg-info/dependency_links.txt
+[2.041s] writing entry points to ../../../build/roarm_vision/roarm_vision.egg-info/entry_points.txt
+[2.042s] writing requirements to ../../../build/roarm_vision/roarm_vision.egg-info/requires.txt
+[2.042s] writing top-level names to ../../../build/roarm_vision/roarm_vision.egg-info/top_level.txt
+[2.042s] reading manifest file '../../../build/roarm_vision/roarm_vision.egg-info/SOURCES.txt'
+[2.042s] writing manifest file '../../../build/roarm_vision/roarm_vision.egg-info/SOURCES.txt'
+[2.042s] running build
+[2.043s] running build_py
+[2.043s] running install
+[2.044s] running install_lib
+[2.046s] running install_data
+[2.046s] copying launch/face_tracking.launch.py -> /home/nishtha/roarm_ws_em0/install/roarm_vision/share/roarm_vision/launch
+[2.046s] running install_egg_info
+[2.047s] removing '/home/nishtha/roarm_ws_em0/install/roarm_vision/lib/python3.10/site-packages/roarm_vision-0.0.0-py3.10.egg-info' (and everything under it)
+[2.048s] Copying ../../../build/roarm_vision/roarm_vision.egg-info to /home/nishtha/roarm_ws_em0/install/roarm_vision/lib/python3.10/site-packages/roarm_vision-0.0.0-py3.10.egg-info
+[2.049s] running install_scripts
+[2.073s] Installing arm_controller_node script to /home/nishtha/roarm_ws_em0/install/roarm_vision/lib/roarm_vision
+[2.073s] Installing face_tracker_node script to /home/nishtha/roarm_ws_em0/install/roarm_vision/lib/roarm_vision
+[2.073s] Installing json_bridge_node script to /home/nishtha/roarm_ws_em0/install/roarm_vision/lib/roarm_vision
+[2.074s] writing list of installed files to '/home/nishtha/roarm_ws_em0/build/roarm_vision/install.log'
+[2.106s] Invoked command in '/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_vision' returned '0': PYTHONPATH=/home/nishtha/roarm_ws_em0/build/roarm_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nishtha/roarm_ws_em0/install/roarm_vision/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/roarm_vision build --build-base /home/nishtha/roarm_ws_em0/build/roarm_vision/build install --record /home/nishtha/roarm_ws_em0/build/roarm_vision/install.log --install-scripts $base/lib/roarm_vision --single-version-externally-managed install_data

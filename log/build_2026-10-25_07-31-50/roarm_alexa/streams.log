@@ -1,0 +1,51 @@
+[0.040s] Invoking command in '/home/nishtha/roarm_ws_em0/build/roarm_alexa': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_msgs:/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_msgs:/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/lib:/home/nishtha/roarm_ws_em0/install/roarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages:/home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_alexa -- -j4 -l4
+[0.239s] [  0%] Built target ament_cmake_python_copy_roarm_alexa
+[0.246s] [ 50%] Built target task_server_node
+[0.309s] [ 75%] [32mBuilding CXX object CMakeFiles/task_server.dir/src/task_server.cpp.o[0m
+[0.849s] running egg_info
+[0.850s] writing roarm_alexa.egg-info/PKG-INFO
+[0.852s] writing dependency_links to roarm_alexa.egg-info/dependency_links.txt
+[0.852s] writing top-level names to roarm_alexa.egg-info/top_level.txt
+[0.856s] reading manifest file 'roarm_alexa.egg-info/SOURCES.txt'
+[0.859s] writing manifest file 'roarm_alexa.egg-info/SOURCES.txt'
+[0.901s] [ 75%] Built target ament_cmake_python_build_roarm_alexa_egg
+[8.287s] [01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:194:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+[8.287s]   194 |     [01;31m[Kif[m[K(arm_plan_success && gripper_plan_success)
+[8.288s]       |     [01;31m[K^~[m[K
+[8.288s] [01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:200:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kelse[m[K’
+[8.288s]   200 |     [01;31m[Kelse[m[K
+[8.288s]       |     [01;31m[K^~~~[m[K
+[8.291s] [01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:206:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kresult[m[K’ does not name a type
+[8.291s]   206 |     [01;31m[Kresult[m[K->success = true;
+[8.291s]       |     [01;31m[K^~~~~~[m[K
+[8.296s] [01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:207:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kgoal_handle[m[K’ does not name a type
+[8.296s]   207 |     [01;31m[Kgoal_handle[m[K->succeed(result);
+[8.296s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[8.296s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[8.296s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[8.296s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[8.296s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[8.296s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[8.296s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[8.297s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[8.297s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[8.297s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[8.297s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[8.297s]                  from [01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:1[m[K:
+[8.297s] [01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:208:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kdo[m[K’
+[8.297s]   208 |     [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Goal succeeded");
+[8.297s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[8.297s] [01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:208:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kwhile[m[K’
+[8.297s]   208 |     [01;31m[KRCLCPP_INFO[m[K(get_logger(), "Goal succeeded");
+[8.297s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[8.297s] [01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:209:4:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ after class definition
+[8.297s]   209 |   }
+[8.298s]       |    [01;31m[K^[m[K
+[8.298s]       |    [32m[K;[m[K
+[8.349s] [01m[K/home/nishtha/roarm_ws_em0/src/roarm_main/roarm_alexa/src/task_server.cpp:211:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+[8.349s]   211 | [01;31m[K}[m[K  // namespace roarm_alexa
+[8.349s]       | [01;31m[K^[m[K
+[11.824s] gmake[2]: *** [CMakeFiles/task_server.dir/build.make:76: CMakeFiles/task_server.dir/src/task_server.cpp.o] Error 1
+[11.825s] gmake[1]: *** [CMakeFiles/Makefile2:142: CMakeFiles/task_server.dir/all] Error 2
+[11.825s] gmake: *** [Makefile:146: all] Error 2
+[11.828s] Invoked command in '/home/nishtha/roarm_ws_em0/build/roarm_alexa' returned '2': AMENT_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_msgs:/home/nishtha/roarm_ws_em0/install/roarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit:/home/nishtha/roarm_ws_em0/install/roarm_msgs:/home/nishtha/roarm_ws_em0/install/roarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/lib:/home/nishtha/roarm_ws_em0/install/roarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nishtha/roarm_ws_em0/install/roarm_moveit/local/lib/python3.10/dist-packages:/home/nishtha/roarm_ws_em0/install/roarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nishtha/roarm_ws_em0/build/roarm_alexa -- -j4 -l4
